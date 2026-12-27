@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-HK" data-stage="p1-p3">
+<html lang="zh-HK" data-stage="p1-p3" data-font="lg">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -26,6 +26,7 @@
         </div>
       </div>
       <div class="top-actions">
+        <button type="button" class="icon-btn" id="btn-font-cycle" title="切換字體大小（標準／大字／特大）" aria-label="切換字體大小">字+</button>
         <button type="button" class="icon-btn btn-install-accent" id="btn-install" hidden>安裝</button>
         <button type="button" class="icon-btn" id="btn-settings" aria-expanded="false" aria-controls="panel-tools">管理</button>
       </div>
@@ -72,6 +73,14 @@
             <button type="button" data-trlang="yue" aria-pressed="true">廣東話</button>
             <button type="button" data-trlang="cmn" aria-pressed="false">普通話</button>
             <button type="button" data-trlang="none" aria-pressed="false">只讀英文</button>
+          </div>
+        </div>
+        <div class="tool-row">
+          <span class="tool-label">字體大小</span>
+          <div class="seg" role="group" aria-label="字體大小">
+            <button type="button" data-fsize="md" aria-pressed="false">標準</button>
+            <button type="button" data-fsize="lg" aria-pressed="true">大字</button>
+            <button type="button" data-fsize="xl" aria-pressed="false">特大</button>
           </div>
         </div>
         <div class="tool-row">

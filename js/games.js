@@ -403,7 +403,7 @@
           ${!r.answered ? `
             <div style="margin-top:8px;display:flex;align-items:center;justify-content:space-between;">
               <button type="button" class="mini-btn" id="btn-hint">${r.hintShown ? "提示：" + E.esc(hintText) : "顯示首字母提示"}</button>
-              <span style="font-size:12px;color:var(--muted);">共 ${q.answer.replace(/\s/g, "").length} 個字母</span>
+              <span style="font-size:0.8rem;color:var(--muted);">共 ${q.answer.replace(/\s/g, "").length} 個字母</span>
             </div>
           ` : ""}
         `}

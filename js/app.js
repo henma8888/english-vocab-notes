@@ -24,7 +24,8 @@
     trLang: "yue",
     rate: 0.95,
     showMeaning: true,
-    showExample: true
+    showExample: true,
+    fontSize: "lg"
   };
 
   const state = {
@@ -679,7 +680,7 @@
         <button type="button" class="mini-btn tog-example${showExample ? " active" : ""}" id="btn-toggle-example" aria-pressed="${showExample}">
           ${showExample ? "例句：開" : "例句：關"}
         </button>
-        <span style="margin-left:auto;font-size:11.5px;color:var(--muted);">${state.prefs.accent === "en-GB" ? "英式" : "美式"} · ${trLabel}</span>
+        <span style="margin-left:auto;font-size:0.78rem;color:var(--muted);">${state.prefs.accent === "en-GB" ? "英式" : "美式"} · ${trLabel}</span>
         <p class="read-bar-note">每詞已分開「英文／解釋／例句」；可以關掉「解釋」當自測表。按「由此」即由嗰詞連讀。</p>
       </div>
       ${words.length === 0 ? `<div class="empty-state">呢個篩選未有生字。</div>` : `
@@ -720,7 +721,7 @@
                         <span class="sec-tag sec-tag-ex" style="margin-bottom:3px;">例句</span>
                         <p class="vi-ex-en" lang="en">${esc(w.example)}</p>
                       </div>
-                      <button type="button" class="speak-btn speak-coral" style="height:26px;padding:0 8px;font-size:11px;" data-speak-id="lex:${esc(w.id)}" data-speak-text="${esc(w.example)}" data-idle-label="讀句">🔊 讀句</button>
+                      <button type="button" class="speak-btn speak-coral" style="min-height:30px;padding:3px 10px;font-size:0.78rem;" data-speak-id="lex:${esc(w.id)}" data-speak-text="${esc(w.example)}" data-idle-label="讀句">🔊 讀句</button>
                     </div>
                     ${showMeaning && w.exampleZh ? `<p class="vi-ex-zh">${esc(w.exampleZh)}</p>` : ""}
                   </div>
@@ -1030,6 +1031,13 @@
   // ------------------------------------------------------------
   function syncHeaderUI() {
     document.documentElement.setAttribute("data-stage", state.prefs.level);
+    const fsize = state.prefs.fontSize || "lg";
+    document.documentElement.setAttribute("data-font", fsize);
+    const fBtn = document.getElementById("btn-font-cycle");
+    if (fBtn) fBtn.textContent = fsize === "md" ? "字：中" : fsize === "xl" ? "字：特大" : "字：大";
+    document.querySelectorAll("[data-fsize]").forEach((btn) => {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-fsize") === fsize));
+    });
     document.querySelectorAll(".level-pill").forEach((btn) => {
       btn.setAttribute("aria-pressed", String(btn.getAttribute("data-level") === state.prefs.level));
     });
@@ -1128,6 +1136,25 @@
         syncHeaderUI();
       });
     });
+    document.querySelectorAll("[data-fsize]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.prefs.fontSize = btn.getAttribute("data-fsize") || "lg";
+        saveJsonStorage(KEYS.prefs, state.prefs);
+        syncHeaderUI();
+      });
+    });
+    const fontCycleBtn = document.getElementById("btn-font-cycle");
+    if (fontCycleBtn) {
+      fontCycleBtn.addEventListener("click", () => {
+        const order = ["lg", "xl", "md"];
+        const cur = state.prefs.fontSize || "lg";
+        const next = order[(order.indexOf(cur) + 1) % order.length];
+        state.prefs.fontSize = next;
+        saveJsonStorage(KEYS.prefs, state.prefs);
+        syncHeaderUI();
+        toast(next === "xl" ? "已轉做「特大」字體" : next === "md" ? "已轉做「標準」字體" : "已轉做「大字」字體");
+      });
+    }
 
     document.getElementById("btn-sync").addEventListener("click", () => loadAllData(true));
     document.getElementById("import-file").addEventListener("change", async (e) => {
