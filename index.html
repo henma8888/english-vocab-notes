@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-HK" data-stage="p1-p3">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#264653" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="英語詞卡" />
+  <meta name="description" content="英語詞卡筆記：香港初小、高小、初中、高中英文詞卡、文法與離線小遊戲，支援 iPhone 及 Android 離線使用。" />
+  <title>英語詞卡筆記 · Vocab &amp; Grammar</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <img class="brand-icon" src="./favicon.svg" alt="" width="38" height="38" />
+        <div class="brand-text">
+          <h1>英語詞卡筆記</h1>
+          <p id="status-line">離線可用 · 中小學英文</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn btn-install-accent" id="btn-install" hidden>安裝</button>
+        <button type="button" class="icon-btn" id="btn-settings" aria-expanded="false" aria-controls="panel-tools">管理</button>
+      </div>
+    </header>
+
+    <!-- Primary 4-stage level selector -->
+    <nav class="level-bar" role="group" aria-label="學習階段">
+      <button type="button" class="level-pill pill-p1" data-level="p1-p3" aria-pressed="true">
+        <span>初小</span><small>P1–3</small>
+      </button>
+      <button type="button" class="level-pill pill-p4" data-level="p4-p6" aria-pressed="false">
+        <span>高小</span><small>P4–6</small>
+      </button>
+      <button type="button" class="level-pill pill-s1" data-level="s1-s3" aria-pressed="false">
+        <span>初中</span><small>S1–3</small>
+      </button>
+      <button type="button" class="level-pill pill-s4" data-level="s4-s6" aria-pressed="false">
+        <span>高中</span><small>S4–6</small>
+      </button>
+    </nav>
+
+    <!-- 4 Main Mode Tabs -->
+    <nav class="mode-tabs" role="tablist" aria-label="學習模式">
+      <button type="button" role="tab" id="tab-card" data-tab="card" aria-selected="true">詞卡</button>
+      <button type="button" role="tab" id="tab-list" data-tab="list" aria-selected="false">列表</button>
+      <button type="button" role="tab" id="tab-grammar" data-tab="grammar" aria-selected="false">文法</button>
+      <button type="button" role="tab" id="tab-game" data-tab="game" aria-selected="false">小遊戲</button>
+    </nav>
+
+    <!-- Expandable Tools / Import / Voice Settings Drawer -->
+    <section id="panel-tools" class="tools-drawer" hidden aria-label="詞庫與語音設定">
+      <div class="tool-group">
+        <h3>英文發音與連讀設定</h3>
+        <div class="tool-row">
+          <span class="tool-label">口音</span>
+          <div class="seg" role="group" aria-label="英文口音">
+            <button type="button" data-accent="en-GB" aria-pressed="true">英式</button>
+            <button type="button" data-accent="en-US" aria-pressed="false">美式</button>
+          </div>
+        </div>
+        <div class="tool-row">
+          <span class="tool-label">連讀翻譯</span>
+          <div class="seg" role="group" aria-label="連讀翻譯語言">
+            <button type="button" data-trlang="yue" aria-pressed="true">廣東話</button>
+            <button type="button" data-trlang="cmn" aria-pressed="false">普通話</button>
+            <button type="button" data-trlang="none" aria-pressed="false">只讀英文</button>
+          </div>
+        </div>
+        <div class="tool-row">
+          <span class="tool-label">語速</span>
+          <div class="seg" role="group" aria-label="發音語速">
+            <button type="button" data-rate="0.75" aria-pressed="false">慢速</button>
+            <button type="button" data-rate="0.95" aria-pressed="true">正常</button>
+            <button type="button" data-rate="1.15" aria-pressed="false">較快</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tool-group">
+        <h3>更新與匯入詞表</h3>
+        <p class="tool-note">加新詞只要喺 GitHub 改 <code>data/</code> 內嘅 JSON，打開時會自動更新；亦可以手動匯入自訂 JSON（留喺呢部機，離線都用得）。</p>
+        <div class="tool-actions">
+          <button type="button" class="btn-outline" id="btn-sync">↻ 更新詞庫</button>
+          <label class="btn-outline file-btn">
+            ＋ 匯入 JSON
+            <input type="file" id="import-file" accept=".json,application/json" hidden />
+          </label>
+          <button type="button" class="btn-outline" id="btn-export-custom">匯出自訂</button>
+          <button type="button" class="btn-outline" id="btn-copy-template">複製模版</button>
+        </div>
+        <div id="custom-packs-list" class="custom-packs"></div>
+        <div class="tool-actions" style="margin-top: 8px;">
+          <button type="button" class="btn-ghost danger-text" id="btn-reset-mastery">重設呢個階段嘅「已記住」進度</button>
+        </div>
+      </div>
+      <p id="tool-msg" class="tool-msg" role="status" aria-live="polite"></p>
+    </section>
+
+    <main id="main-content" class="main-content">
+      <div id="view-card" class="view-panel" role="tabpanel" aria-labelledby="tab-card"></div>
+      <div id="view-list" class="view-panel" role="tabpanel" aria-labelledby="tab-list" hidden></div>
+      <div id="view-grammar" class="view-panel" role="tabpanel" aria-labelledby="tab-grammar" hidden></div>
+      <div id="view-game" class="view-panel" role="tabpanel" aria-labelledby="tab-game" hidden></div>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </div>
+
+  <script src="./js/app.js"></script>
+  <script src="./js/games.js"></script>
+</body>
+</html>

@@ -1,0 +1,1153 @@
+{
+  "updated": "2026-12-27",
+  "cards": [
+    {
+      "id": "g-p1-01",
+      "level": "p1-p3",
+      "tag": "be 動詞",
+      "title": "am / is / are 的用法",
+      "pattern": "I am / He, She, It is / You, We, They are",
+      "explain": "介紹自己、別人或形容感覺時會用 be 動詞：I 配 am；單數（he、she、it、Tom）配 is；複數（you、we、they、two cats）配 are。",
+      "examples": [
+        {
+          "en": "I am eight years old.",
+          "zh": "我八歲。"
+        },
+        {
+          "en": "The dog is very happy.",
+          "zh": "這隻狗很開心。"
+        },
+        {
+          "en": "We are good friends.",
+          "zh": "我們是好朋友。"
+        }
+      ],
+      "mistake": {
+        "wrong": "She are my sister.",
+        "right": "She is my sister.",
+        "why": "She 是一個人（單數），要用 is。"
+      },
+      "quiz": [
+        {
+          "sentence": "My brother ______ tall and funny.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": "is",
+          "explain": "My brother 是單數第三人稱，配 is。"
+        },
+        {
+          "sentence": "Tom and Amy ______ in the library.",
+          "options": [
+            "am",
+            "is",
+            "are",
+            "has"
+          ],
+          "answer": "are",
+          "explain": "Tom and Amy 有兩個人（複數），配 are。"
+        }
+      ]
+    },
+    {
+      "id": "g-p1-02",
+      "level": "p1-p3",
+      "tag": "冠詞",
+      "title": "a / an 的分別",
+      "pattern": "a + 子音開頭音 / an + 母音開頭音 (a, e, i, o, u)",
+      "explain": "數「一個」單數可數名詞時要看發音：母音（a, e, i, o, u 音）開頭用 an，其他子音開頭用 a。",
+      "examples": [
+        {
+          "en": "She eats an apple.",
+          "zh": "她吃一個蘋果。"
+        },
+        {
+          "en": "I have a red pencil.",
+          "zh": "我有一支紅鉛筆。"
+        },
+        {
+          "en": "Take an umbrella with you.",
+          "zh": "帶一把雨傘吧。"
+        }
+      ],
+      "mistake": {
+        "wrong": "I see a orange cat.",
+        "right": "I see an orange cat.",
+        "why": "orange 是母音開頭，前面要用 an。"
+      },
+      "quiz": [
+        {
+          "sentence": "It is raining. Please bring ______ umbrella.",
+          "options": [
+            "a",
+            "an",
+            "some",
+            "two"
+          ],
+          "answer": "an",
+          "explain": "umbrella 以母音 /ʌ/ 開頭，要用 an。"
+        },
+        {
+          "sentence": "Dad buys ______ big cake for my birthday.",
+          "options": [
+            "a",
+            "an",
+            "are",
+            "in"
+          ],
+          "answer": "a",
+          "explain": "big 是子音 /b/ 開頭，要用 a。"
+        }
+      ]
+    },
+    {
+      "id": "g-p1-03",
+      "level": "p1-p3",
+      "tag": "名詞",
+      "title": "名詞單數與複數",
+      "pattern": "book → books / box → boxes / baby → babies",
+      "explain": "有多於一個時，一般加 -s；字尾是 s、x、ch、sh、o 常見加 -es；「子音 + y」去 y 加 -ies。",
+      "examples": [
+        {
+          "en": "I have three pencils.",
+          "zh": "我有三支鉛筆。"
+        },
+        {
+          "en": "There are two boxes on the desk.",
+          "zh": "書枱上有兩個盒。"
+        },
+        {
+          "en": "The babies are sleeping.",
+          "zh": "嬰兒們正在睡覺。"
+        }
+      ],
+      "mistake": {
+        "wrong": "Two babys are smiling.",
+        "right": "Two babies are smiling.",
+        "why": "baby 是「子音 + y」，變複數要改 y 為 ies。"
+      },
+      "quiz": [
+        {
+          "sentence": "Mum puts four ______ into the bag.",
+          "options": [
+            "apple",
+            "apples",
+            "applees",
+            "an apple"
+          ],
+          "answer": "apples",
+          "explain": "four 是四個（複數），apple 直接加 s。"
+        },
+        {
+          "sentence": "There are five ______ in the classroom.",
+          "options": [
+            "box",
+            "boxs",
+            "boxes",
+            "boxies"
+          ],
+          "answer": "boxes",
+          "explain": "box 字尾是 x，變複數要加 es。"
+        }
+      ]
+    },
+    {
+      "id": "g-p1-04",
+      "level": "p1-p3",
+      "tag": "時態",
+      "title": "現在簡單式 (習慣)",
+      "pattern": "I/You/We/They + 原形動詞 | He/She/It + 動詞加 s/es",
+      "explain": "說每天的習慣或事實時用現在簡單式。主語是 he、she、it 或單數名字時，動詞記得加 -s 或 -es。",
+      "examples": [
+        {
+          "en": "I read every night.",
+          "zh": "我每晚都看書。"
+        },
+        {
+          "en": "He plays football after school.",
+          "zh": "他放學後踢足球。"
+        },
+        {
+          "en": "My cat drinks milk.",
+          "zh": "我的貓喝牛奶。"
+        }
+      ],
+      "mistake": {
+        "wrong": "She like drawing animals.",
+        "right": "She likes drawing animals.",
+        "why": "She 是第三人稱單數，動詞要加 s。"
+      },
+      "quiz": [
+        {
+          "sentence": "Emily ______ her teeth every morning.",
+          "options": [
+            "brush",
+            "brushes",
+            "brushing",
+            "brushed"
+          ],
+          "answer": "brushes",
+          "explain": "every morning 表習慣；Emily 單數，brush 字尾 sh 加 es。"
+        },
+        {
+          "sentence": "We ______ to the park on Sundays.",
+          "options": [
+            "go",
+            "goes",
+            "going",
+            "am go"
+          ],
+          "answer": "go",
+          "explain": "We 是複數，直接用原形動詞 go。"
+        }
+      ]
+    },
+    {
+      "id": "g-p1-05",
+      "level": "p1-p3",
+      "tag": "時態",
+      "title": "現在進行式 (正在做)",
+      "pattern": "am / is / are + 動詞-ing",
+      "explain": "看到 now、Look!、Listen! 表示「此刻正在發生」，一定要有 be 動詞再加動詞-ing，唔可以漏掉其中一邊。",
+      "examples": [
+        {
+          "en": "Look! The birds are flying.",
+          "zh": "看！雀仔正在飛。"
+        },
+        {
+          "en": "I am eating breakfast now.",
+          "zh": "我現在正在吃早餐。"
+        }
+      ],
+      "mistake": {
+        "wrong": "He swimming in the pool now.",
+        "right": "He is swimming in the pool now.",
+        "why": "進行式不能漏掉 be 動詞（is）。"
+      },
+      "quiz": [
+        {
+          "sentence": "Listen! Sarah ______ a song.",
+          "options": [
+            "sing",
+            "sings",
+            "is singing",
+            "are singing"
+          ],
+          "answer": "is singing",
+          "explain": "Listen! 表示此刻正在唱，Sarah 單數配 is singing。"
+        },
+        {
+          "sentence": "The children ______ in the park now.",
+          "options": [
+            "is running",
+            "are running",
+            "run",
+            "runs"
+          ],
+          "answer": "are running",
+          "explain": "children 是複數（小朋友們），配 are running。"
+        }
+      ]
+    },
+    {
+      "id": "g-p1-06",
+      "level": "p1-p3",
+      "tag": "介系詞",
+      "title": "時間介系詞 in / on / at",
+      "pattern": "at + 時間點 | on + 星期／日期 | in + 月份／季節／早午晚",
+      "explain": "記住口訣：「at 幾點，on 邊日，in 月季早午晚」。",
+      "examples": [
+        {
+          "en": "I wake up at seven o'clock.",
+          "zh": "我七點鐘起床。"
+        },
+        {
+          "en": "We swim on Sunday.",
+          "zh": "我們星期日去游泳。"
+        },
+        {
+          "en": "It is hot in summer.",
+          "zh": "夏天很熱。"
+        }
+      ],
+      "mistake": {
+        "wrong": "I have art class in Monday.",
+        "right": "I have art class on Monday.",
+        "why": "星期幾一定要用 on，不可用 in。"
+      },
+      "quiz": [
+        {
+          "sentence": "Our school picnic is ______ Friday.",
+          "options": [
+            "at",
+            "on",
+            "in",
+            "to"
+          ],
+          "answer": "on",
+          "explain": "星期幾（Friday）配 on。"
+        },
+        {
+          "sentence": "I drink milk ______ the morning.",
+          "options": [
+            "at",
+            "on",
+            "in",
+            "for"
+          ],
+          "answer": "in",
+          "explain": "the morning / afternoon / evening 配 in。"
+        }
+      ]
+    },
+    {
+      "id": "g-p4-01",
+      "level": "p4-p6",
+      "tag": "時態",
+      "title": "過去簡單式 (Simple Past)",
+      "pattern": "主語 + 動詞過去式 (visited / went / ate)",
+      "explain": "見到 yesterday、last week、ago 等過去時間字眼，要用過去式。規則動詞加 -ed，不規則動詞（go→went、eat→ate）要特別背。",
+      "examples": [
+        {
+          "en": "We visited the museum yesterday.",
+          "zh": "我們昨天參觀了博物館。"
+        },
+        {
+          "en": "Did you buy any fruit last night?",
+          "zh": "你昨晚有買水果嗎？"
+        }
+      ],
+      "mistake": {
+        "wrong": "Did she went to school yesterday?",
+        "right": "Did she go to school yesterday?",
+        "why": "用 did 發問後，後面的動詞要變回原形。"
+      },
+      "quiz": [
+        {
+          "sentence": "I ______ my homework an hour ago.",
+          "options": [
+            "finish",
+            "finishes",
+            "finished",
+            "finishing"
+          ],
+          "answer": "finished",
+          "explain": "an hour ago 代表過去，用 finished。"
+        },
+        {
+          "sentence": "Did you ______ the library yesterday?",
+          "options": [
+            "visit",
+            "visited",
+            "visiting",
+            "visits"
+          ],
+          "answer": "visit",
+          "explain": "助動詞 did 後面要跟原形動詞 visit。"
+        }
+      ]
+    },
+    {
+      "id": "g-p4-02",
+      "level": "p4-p6",
+      "tag": "形容詞",
+      "title": "比較級與最高級",
+      "pattern": "短字：-er than / the -est | 長字：more ... than / the most ...",
+      "explain": "兩樣東西比較用比較級（加 than）；三樣或以上比較用最高級（前面要加 the）。",
+      "examples": [
+        {
+          "en": "This bag is lighter than that one.",
+          "zh": "這個袋比那個輕。"
+        },
+        {
+          "en": "Reading is the most useful hobby.",
+          "zh": "閱讀是最有用的嗜好。"
+        }
+      ],
+      "mistake": {
+        "wrong": "She is more taller than me.",
+        "right": "She is taller than me.",
+        "why": "tall 是短字，直接用 taller，不能同時加 more。"
+      },
+      "quiz": [
+        {
+          "sentence": "This sofa is ______ than the wooden chair.",
+          "options": [
+            "comfortable",
+            "more comfortable",
+            "most comfortable",
+            "comfortabler"
+          ],
+          "answer": "more comfortable",
+          "explain": "comfortable 是長形容詞，比較級用 more comfortable。"
+        },
+        {
+          "sentence": "January is ______ month of the year here.",
+          "options": [
+            "cold",
+            "colder",
+            "the coldest",
+            "most cold"
+          ],
+          "answer": "the coldest",
+          "explain": "一年十二個月中比較，用最高級 the coldest。"
+        }
+      ]
+    },
+    {
+      "id": "g-p4-03",
+      "level": "p4-p6",
+      "tag": "名詞",
+      "title": "可數與不可數名詞 (many / much / a few / a little)",
+      "pattern": "可數：many / a few | 不可數：much / a little",
+      "explain": "不可數名詞（如 water、advice、rubbish、pollution、pocket money）沒有複數 -s，也不可以配 many 或 a/an。",
+      "examples": [
+        {
+          "en": "There is not much rubbish on the floor.",
+          "zh": "地上沒有太多垃圾。"
+        },
+        {
+          "en": "We have a few apples left.",
+          "zh": "我們還剩下幾個蘋果。"
+        }
+      ],
+      "mistake": {
+        "wrong": "He gave me many good advices.",
+        "right": "He gave me much good advice.",
+        "why": "advice 不可數，不能加 s 也不能用 many。"
+      },
+      "quiz": [
+        {
+          "sentence": "How ______ pocket money do you save each week?",
+          "options": [
+            "many",
+            "much",
+            "few",
+            "a few"
+          ],
+          "answer": "much",
+          "explain": "pocket money 不可數，詢問數量用 How much。"
+        },
+        {
+          "sentence": "Only ______ students joined the trip today.",
+          "options": [
+            "much",
+            "a little",
+            "a few",
+            "little"
+          ],
+          "answer": "a few",
+          "explain": "students 是可數複數，用 a few。"
+        }
+      ]
+    },
+    {
+      "id": "g-p4-04",
+      "level": "p4-p6",
+      "tag": "形容詞",
+      "title": "-ed 與 -ing 形容詞",
+      "pattern": "人感到... → -ed | 事物令人... → -ing",
+      "explain": "表達人的感受用 -ed（excited、tired、bored）；形容事情或物件本身的特性用 -ing（exciting、tiring、boring）。",
+      "examples": [
+        {
+          "en": "The students feel excited about the game.",
+          "zh": "學生對比賽感到興奮。"
+        },
+        {
+          "en": "The football match is very exciting.",
+          "zh": "這場足球賽非常刺激。"
+        }
+      ],
+      "mistake": {
+        "wrong": "I am very exciting to go to Japan.",
+        "right": "I am very excited to go to Japan.",
+        "why": "「我」是感受的一方，應該用 excited。"
+      },
+      "quiz": [
+        {
+          "sentence": "The science film was really ______.",
+          "options": [
+            "interest",
+            "interested",
+            "interesting",
+            "interests"
+          ],
+          "answer": "interesting",
+          "explain": "形容電影令人覺得有趣，用 interesting。"
+        },
+        {
+          "sentence": "Dad felt ______ after walking all afternoon.",
+          "options": [
+            "tire",
+            "tired",
+            "tiring",
+            "tires"
+          ],
+          "answer": "tired",
+          "explain": "形容爸爸的感受，用 tired。"
+        }
+      ]
+    },
+    {
+      "id": "g-p4-05",
+      "level": "p4-p6",
+      "tag": "助動詞",
+      "title": "情態動詞 should / must / could",
+      "pattern": "should / must / can / could + 原形動詞",
+      "explain": "should 表建議（應該）、must 表必須、could 表禮貌請求或過去能力；後面全部都要接原形動詞，不加 s 或 ed。",
+      "examples": [
+        {
+          "en": "We should recycle plastic bottles.",
+          "zh": "我們應該回收膠樽。"
+        },
+        {
+          "en": "You must not run in the corridor.",
+          "zh": "你不可在走廊奔跑。"
+        }
+      ],
+      "mistake": {
+        "wrong": "She must finishes her test first.",
+        "right": "She must finish her test first.",
+        "why": "must 後面的動詞一定要保持原形。"
+      },
+      "quiz": [
+        {
+          "sentence": "We should ______ off the lights before leaving.",
+          "options": [
+            "turn",
+            "turns",
+            "turned",
+            "turning"
+          ],
+          "answer": "turn",
+          "explain": "should 後面配原形動詞 turn。"
+        },
+        {
+          "sentence": "______ you lend me your eraser, please?",
+          "options": [
+            "Must",
+            "Should",
+            "Could",
+            "Did"
+          ],
+          "answer": "Could",
+          "explain": "禮貌地向別人借東西，用 Could you ...?。"
+        }
+      ]
+    },
+    {
+      "id": "g-p4-06",
+      "level": "p4-p6",
+      "tag": "時態",
+      "title": "將來式 will 與 be going to",
+      "pattern": "will + 原形動詞 | am/is/are going to + 原形動詞",
+      "explain": "談及未來決定或預測用 will；談及已經計劃好要去做的事多用 be going to。見到 tomorrow、next week 常出現。",
+      "examples": [
+        {
+          "en": "I am going to practise piano tonight.",
+          "zh": "我今晚打算練習鋼琴。"
+        },
+        {
+          "en": "It will be sunny tomorrow.",
+          "zh": "明天將會晴朗。"
+        }
+      ],
+      "mistake": {
+        "wrong": "We will going to visit Ocean Park.",
+        "right": "We are going to visit Ocean Park.",
+        "why": "will 和 going to 不能同時使用。"
+      },
+      "quiz": [
+        {
+          "sentence": "She is going to ______ her birthday tomorrow.",
+          "options": [
+            "celebrate",
+            "celebrates",
+            "celebrated",
+            "celebrating"
+          ],
+          "answer": "celebrate",
+          "explain": "be going to 後面接原形動詞 celebrate。"
+        },
+        {
+          "sentence": "I think our team ______ win the match.",
+          "options": [
+            "will",
+            "is",
+            "are",
+            "was"
+          ],
+          "answer": "will",
+          "explain": "表達推測（I think ...）配 will + 原形動詞。"
+        }
+      ]
+    },
+    {
+      "id": "g-s1-01",
+      "level": "s1-s3",
+      "tag": "時態",
+      "title": "現在完成式 (Present Perfect)",
+      "pattern": "have / has + 過去分詞 (p.p.)",
+      "explain": "用於從過去持續至今的經驗或剛完成的動作，常配 since、for、already、yet、ever、never。注意：不可跟確定過去時間（如 yesterday）一起用。",
+      "examples": [
+        {
+          "en": "I have lived in Hong Kong for ten years.",
+          "zh": "我已在香港住了十年。"
+        },
+        {
+          "en": "Have you finished your project yet?",
+          "zh": "你完成專題報告了嗎？"
+        }
+      ],
+      "mistake": {
+        "wrong": "I have seen him yesterday.",
+        "right": "I saw him yesterday.",
+        "why": "有確定過去時間 yesterday，只能用過去簡單式。"
+      },
+      "quiz": [
+        {
+          "sentence": "She has studied English ______ 2020.",
+          "options": [
+            "for",
+            "since",
+            "ago",
+            "in"
+          ],
+          "answer": "since",
+          "explain": "since + 時間點（2020）；for + 一段時間。"
+        },
+        {
+          "sentence": "They have not solved the problem ______.",
+          "options": [
+            "already",
+            "ever",
+            "yet",
+            "since"
+          ],
+          "answer": "yet",
+          "explain": "否定句句尾「尚未」用 yet。"
+        }
+      ]
+    },
+    {
+      "id": "g-s1-02",
+      "level": "s1-s3",
+      "tag": "語態",
+      "title": "被動語態 (Passive Voice)",
+      "pattern": "be 動詞 (is/are/was/were) + 過去分詞 (p.p.)",
+      "explain": "當句子重點是「被做的物件」而非「做的人」時使用被動式，例如新聞報道、環保步驟或科學說明。",
+      "examples": [
+        {
+          "en": "Plastic bottles are recycled every week.",
+          "zh": "膠樽每星期被回收。"
+        },
+        {
+          "en": "The poster was designed by our class.",
+          "zh": "這張海報是由我們班設計的。"
+        }
+      ],
+      "mistake": {
+        "wrong": "The window broke by a ball.",
+        "right": "The window was broken by a ball.",
+        "why": "窗是「被打破」，需要 was + p.p.。"
+      },
+      "quiz": [
+        {
+          "sentence": "Many trees ______ in the park last month.",
+          "options": [
+            "planted",
+            "were planted",
+            "are planting",
+            "plant"
+          ],
+          "answer": "were planted",
+          "explain": "last month（過去）+ 樹「被種植」（複數），用 were planted。"
+        },
+        {
+          "sentence": "This app ______ by millions of students.",
+          "options": [
+            "uses",
+            "is used",
+            "using",
+            "used to"
+          ],
+          "answer": "is used",
+          "explain": "應用程式是被學生使用的，用被動式 is used。"
+        }
+      ]
+    },
+    {
+      "id": "g-s1-03",
+      "level": "s1-s3",
+      "tag": "條件句",
+      "title": "第一條件句 (First Conditional)",
+      "pattern": "If + 現在簡單式, ... will + 原形動詞",
+      "explain": "表示將來「很可能發生」的條件與結果。特別注意：if 子句裡面用現在簡單式，唔好用 will！",
+      "examples": [
+        {
+          "en": "If it rains, we will cancel the picnic.",
+          "zh": "如果下雨，我們會取消野餐。"
+        },
+        {
+          "en": "You will feel better if you rest more.",
+          "zh": "如果你多休息，會感覺好點。"
+        }
+      ],
+      "mistake": {
+        "wrong": "If he will study hard, he will pass.",
+        "right": "If he studies hard, he will pass.",
+        "why": "if 子句內必須用現在簡單式（studies）。"
+      },
+      "quiz": [
+        {
+          "sentence": "If we ______ waste, the sea will be cleaner.",
+          "options": [
+            "reduce",
+            "will reduce",
+            "reduced",
+            "reducing"
+          ],
+          "answer": "reduce",
+          "explain": "第一條件句的 if 子句用現在簡單式 reduce。"
+        },
+        {
+          "sentence": "She will miss the bus if she ______ up late.",
+          "options": [
+            "wake",
+            "wakes",
+            "will wake",
+            "woke"
+          ],
+          "answer": "wakes",
+          "explain": "she 單數第三人稱，if 子句用 wakes。"
+        }
+      ]
+    },
+    {
+      "id": "g-s1-04",
+      "level": "s1-s3",
+      "tag": "連接詞",
+      "title": "轉折語 Although / However / But",
+      "pattern": "Although + 句子, 句子 | 句子. However, 句子.",
+      "explain": "中文會說「雖然……但是……」，但英文絕不能把 Although 和 but 放在同一句！二選一即可。",
+      "examples": [
+        {
+          "en": "Although he was anxious, he spoke clearly.",
+          "zh": "雖然他很焦慮，但他講得很清晰。"
+        },
+        {
+          "en": "The task was hard. However, we finished it.",
+          "zh": "任務很困難。不過，我們完成了。"
+        }
+      ],
+      "mistake": {
+        "wrong": "Although it was raining, but we went out.",
+        "right": "Although it was raining, we went out.",
+        "why": "英文不可同時用 although 和 but。"
+      },
+      "quiz": [
+        {
+          "sentence": "______ she felt tired, she kept revising.",
+          "options": [
+            "Because",
+            "Although",
+            "So",
+            "But"
+          ],
+          "answer": "Although",
+          "explain": "前後兩句意思對比且中間無 but，用 Although。"
+        },
+        {
+          "sentence": "The match stopped ______ heavy rain.",
+          "options": [
+            "because",
+            "although",
+            "due to",
+            "so"
+          ],
+          "answer": "due to",
+          "explain": "heavy rain 是名詞片語（無動詞），用 due to。"
+        }
+      ]
+    },
+    {
+      "id": "g-s1-05",
+      "level": "s1-s3",
+      "tag": "動名詞",
+      "title": "Gerund (V-ing) vs Infinitive (to V)",
+      "pattern": "avoid / enjoy / finish + V-ing | decide / hope / want + to V",
+      "explain": "某些動詞後面固定接 V-ing（如 enjoy、avoid、mind、look forward to）；另一些固定接 to V（如 decide、agree、encourage sb to）。",
+      "examples": [
+        {
+          "en": "Leave early to avoid getting stuck in traffic.",
+          "zh": "早點出門以免塞在車龍中。"
+        },
+        {
+          "en": "I look forward to hearing from you.",
+          "zh": "我期待收到你的消息。"
+        }
+      ],
+      "mistake": {
+        "wrong": "I look forward to see you soon.",
+        "right": "I look forward to seeing you soon.",
+        "why": "這裡的 to 是介系詞，後面必接 V-ing。"
+      },
+      "quiz": [
+        {
+          "sentence": "Try to avoid ______ your phone right before sleep.",
+          "options": [
+            "use",
+            "to use",
+            "using",
+            "used"
+          ],
+          "answer": "using",
+          "explain": "avoid 後面固定接動名詞 V-ing。"
+        },
+        {
+          "sentence": "The teacher encouraged us ______ questions.",
+          "options": [
+            "ask",
+            "to ask",
+            "asking",
+            "asked"
+          ],
+          "answer": "to ask",
+          "explain": "句型：encourage + 賓語 + to + 原形動詞。"
+        }
+      ]
+    },
+    {
+      "id": "g-s1-06",
+      "level": "s1-s3",
+      "tag": "關係子句",
+      "title": "關係代名詞 who / which / that",
+      "pattern": "人 → who | 物 → which | 人或物皆可 → that",
+      "explain": "用來補充說明前面名詞的資料，使句子更流暢。指人用 who，指物件／動物用 which。",
+      "examples": [
+        {
+          "en": "The girl who won the prize is my classmate.",
+          "zh": "贏得獎項的女生是我同學。"
+        },
+        {
+          "en": "This is the book which helped me a lot.",
+          "zh": "這就是那本幫了我很多的書。"
+        }
+      ],
+      "mistake": {
+        "wrong": "I met a volunteer which speaks French.",
+        "right": "I met a volunteer who speaks French.",
+        "why": "volunteer 是人，應該用 who（或 that）。"
+      },
+      "quiz": [
+        {
+          "sentence": "The student ______ helped me is very reliable.",
+          "options": [
+            "who",
+            "which",
+            "whose",
+            "where"
+          ],
+          "answer": "who",
+          "explain": "先行詞 student 是人且在子句作主語，用 who。"
+        },
+        {
+          "sentence": "He bought a device ______ tracks his steps.",
+          "options": [
+            "who",
+            "which",
+            "when",
+            "whom"
+          ],
+          "answer": "which",
+          "explain": "device 是物件，用 which。"
+        }
+      ]
+    },
+    {
+      "id": "g-s4-01",
+      "level": "s4-s6",
+      "tag": "條件句",
+      "title": "第二與第三條件句 (假設語氣)",
+      "pattern": "Type 2: If + 過去式, would + V | Type 3: If + had p.p., would have p.p.",
+      "explain": "Type 2 假設現在或將來「不大可能／與事實相反」的事；Type 3 後悔或假設「過去已發生且無法改變」的事。",
+      "examples": [
+        {
+          "en": "If I were you, I would compromise.",
+          "zh": "如果我是你，我會妥協。"
+        },
+        {
+          "en": "If they had acted earlier, the crisis would have eased.",
+          "zh": "如果他們早點行動，危機便會緩和。"
+        }
+      ],
+      "mistake": {
+        "wrong": "If she studied harder last year, she would pass.",
+        "right": "If she had studied harder last year, she would have passed.",
+        "why": "談過去事實（last year）必須用第三條件句 had p.p. / would have p.p.。"
+      },
+      "quiz": [
+        {
+          "sentence": "If I ______ more time now, I would join the debate team.",
+          "options": [
+            "have",
+            "had",
+            "will have",
+            "had had"
+          ],
+          "answer": "had",
+          "explain": "與現在事實相反的 Type 2，if 子句用過去式 had。"
+        },
+        {
+          "sentence": "If we had checked the data, we ______ that mistake.",
+          "options": [
+            "would avoid",
+            "will avoid",
+            "would have avoided",
+            "avoided"
+          ],
+          "answer": "would have avoided",
+          "explain": "Type 3 主句用 would have + 過去分詞。"
+        }
+      ]
+    },
+    {
+      "id": "g-s4-02",
+      "level": "s4-s6",
+      "tag": "分詞構句",
+      "title": "分詞片語 (Participle Clauses)",
+      "pattern": "主動 → V-ing | 被動 → V-ed (p.p.)",
+      "explain": "DSE 作文常用來精簡句子及提升句式多樣性。前後主語必須一致：主語主動做該動作用 V-ing，被動受影響用 p.p.。",
+      "examples": [
+        {
+          "en": "Facing a dilemma, he sought advice.",
+          "zh": "面對兩難局面，他尋求建議。"
+        },
+        {
+          "en": "Written carefully, the report gained wide support.",
+          "zh": "這份報告撰寫細心，獲得廣泛支持。"
+        }
+      ],
+      "mistake": {
+        "wrong": "Encouraging by her teacher, she applied.",
+        "right": "Encouraged by her teacher, she applied.",
+        "why": "她是「被老師鼓勵」，所以要用過去分詞 Encouraged。"
+      },
+      "quiz": [
+        {
+          "sentence": "______ by fake news, many readers shared the post.",
+          "options": [
+            "Misleading",
+            "Misled",
+            "Mislead",
+            "To mislead"
+          ],
+          "answer": "Misled",
+          "explain": "讀者是「被假新聞誤導」（被動），用過去分詞 Misled。"
+        },
+        {
+          "sentence": "______ global trends, the firm launched green products.",
+          "options": [
+            "Considering",
+            "Considered",
+            "Consider",
+            "To considering"
+          ],
+          "answer": "Considering",
+          "explain": "公司主動考慮全球趨勢，用現在分詞 Considering。"
+        }
+      ]
+    },
+    {
+      "id": "g-s4-03",
+      "level": "s4-s6",
+      "tag": "倒裝句",
+      "title": "否定詞開首倒裝 (Inversion)",
+      "pattern": "Not only / Never / Seldom + 助動詞 + 主語 + 動詞",
+      "explain": "將 Not only、Never、Rarely、Little 放句首以加強語氣時，後面句子要跟問句一樣倒裝（助動詞放在主語前面），作文非常加分。",
+      "examples": [
+        {
+          "en": "Not only does it save energy, but it also cuts costs.",
+          "zh": "它不但節省能源，也降低成本。"
+        },
+        {
+          "en": "Never have I seen such a comprehensive plan.",
+          "zh": "我從未見過如此全面的計劃。"
+        }
+      ],
+      "mistake": {
+        "wrong": "Not only he finished early, but he helped others.",
+        "right": "Not only did he finish early, but he helped others.",
+        "why": "Not only 放句首時必須倒裝：did he finish。"
+      },
+      "quiz": [
+        {
+          "sentence": "Not only ______ pollution, it also protects wildlife.",
+          "options": [
+            "the law reduces",
+            "does the law reduce",
+            "the law does reduce",
+            "reduces the law"
+          ],
+          "answer": "does the law reduce",
+          "explain": "Not only 置首需用疑問句語序倒裝：does + 主語 + 原形動詞。"
+        },
+        {
+          "sentence": "Rarely ______ such strong support from the public.",
+          "options": [
+            "we see",
+            "we have seen",
+            "have we seen",
+            "saw we"
+          ],
+          "answer": "have we seen",
+          "explain": "Rarely 置首需倒裝，把助動詞 have 提到主語 we 前。"
+        }
+      ]
+    },
+    {
+      "id": "g-s4-04",
+      "level": "s4-s6",
+      "tag": "關係子句",
+      "title": "非限定關係子句 (, which)",
+      "pattern": "完整句子, which + 補充評論（不可用 that）",
+      "explain": "用逗號加 which，可以修飾「前面成件事」；記住非限定關係子句（有逗號）絕對不可以用 that！",
+      "examples": [
+        {
+          "en": "More teens sleep late, which affects their focus.",
+          "zh": "更多青少年遲睡，這影響了他們的專注力。"
+        },
+        {
+          "en": "The policy cut waste, which surprised critics.",
+          "zh": "該政策減少了廢物，令評論員感意外。"
+        }
+      ],
+      "mistake": {
+        "wrong": "She skipped meals, that harmed her health.",
+        "right": "She skipped meals, which harmed her health.",
+        "why": "逗號後面不可用 that，修飾整件事要用 which。"
+      },
+      "quiz": [
+        {
+          "sentence": "The air quality dropped, ______ caused health concerns.",
+          "options": [
+            "that",
+            "which",
+            "who",
+            "what"
+          ],
+          "answer": "which",
+          "explain": "逗號後修飾前面整個情況，只能用 which。"
+        },
+        {
+          "sentence": "Professor Lee, ______ advocates green energy, spoke today.",
+          "options": [
+            "that",
+            "which",
+            "who",
+            "whose"
+          ],
+          "answer": "who",
+          "explain": "非限定子句指人（Professor Lee），用 who。"
+        }
+      ]
+    },
+    {
+      "id": "g-s4-05",
+      "level": "s4-s6",
+      "tag": "轉折語",
+      "title": "Despite / In spite of 與 Whereas",
+      "pattern": "Despite + 名詞 / V-ing | Whereas + 句子（對比）",
+      "explain": "Despite 後面不能直接接句子（要接名詞或 the fact that + 句子），而且不用加 of！In spite of 才需要 of。",
+      "examples": [
+        {
+          "en": "Despite the controversy, the bill passed.",
+          "zh": "儘管存在爭議，法案仍獲通過。"
+        },
+        {
+          "en": "Cities grow rapidly, whereas rural areas shrink.",
+          "zh": "城市急速發展，而鄉村地區卻在萎縮。"
+        }
+      ],
+      "mistake": {
+        "wrong": "Despite of the high cost, they continued.",
+        "right": "Despite the high cost, they continued.",
+        "why": "Despite 本身已含「儘管」，後面切勿加 of。"
+      },
+      "quiz": [
+        {
+          "sentence": "______ facing tight budgets, schools improved IT tools.",
+          "options": [
+            "Although",
+            "Despite",
+            "Because",
+            "However"
+          ],
+          "answer": "Despite",
+          "explain": "facing tight budgets 是動名詞片語（無完整主語動詞），配 Despite。"
+        },
+        {
+          "sentence": "Public buses are affordable, ______ taxis are faster.",
+          "options": [
+            "despite",
+            "due to",
+            "whereas",
+            "in spite of"
+          ],
+          "answer": "whereas",
+          "explain": "對比兩個完整句子，用 whereas（而／相比之下）。"
+        }
+      ]
+    },
+    {
+      "id": "g-s4-06",
+      "level": "s4-s6",
+      "tag": "主謂一致",
+      "title": "主謂一致進階 (Neither...nor / The number of)",
+      "pattern": "the number of + 複數名詞 → 單數動詞 | a number of + 複數名詞 → 複數動詞",
+      "explain": "the number of 指「……的數目」（核心是數目→單數動詞）；a number of 指「許多」（核心是那些事物→複數動詞）。",
+      "examples": [
+        {
+          "en": "The number of electric cars is rising.",
+          "zh": "電動車的數目正在上升。"
+        },
+        {
+          "en": "A number of experts agree with the proposal.",
+          "zh": "許多專家同意這個建議。"
+        }
+      ],
+      "mistake": {
+        "wrong": "The number of applicants are increasing.",
+        "right": "The number of applicants is increasing.",
+        "why": "主語核心是 the number（單數），動詞應用 is。"
+      },
+      "quiz": [
+        {
+          "sentence": "The number of tourists ______ dropped significantly.",
+          "options": [
+            "have",
+            "has",
+            "are",
+            "were"
+          ],
+          "answer": "has",
+          "explain": "The number of 表「數目」，視為單數，用 has。"
+        },
+        {
+          "sentence": "Neither the coach nor the players ______ satisfied.",
+          "options": [
+            "was",
+            "is",
+            "were",
+            "has been"
+          ],
+          "answer": "were",
+          "explain": "neither...nor... 採「就近原則」，靠近動詞的 players 是複數，用 were。"
+        }
+      ]
+    }
+  ]
+}
