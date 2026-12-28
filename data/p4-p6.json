@@ -1061,6 +1061,126 @@
       "exampleZh": "我們把舊衣服捐給慈善機構。",
       "topic": "品德",
       "tip": "配搭：donate A to B"
+    },
+    {
+      "id": "p4-091",
+      "word": "exhibition",
+      "ipa": "/ˌeksɪˈbɪʃn/",
+      "pos": "名詞",
+      "meaning": "展覽",
+      "example": "Our class visited a dinosaur exhibition last week.",
+      "answer": "exhibition",
+      "exampleZh": "我們全班在上星期參觀了一個恐龍展覽。",
+      "topic": "文化",
+      "tip": "動詞：exhibit"
+    },
+    {
+      "id": "p4-092",
+      "word": "typhoon",
+      "ipa": "/taɪˈfuːn/",
+      "pos": "名詞",
+      "meaning": "颱風",
+      "example": "The school was closed because of the typhoon.",
+      "answer": "typhoon",
+      "exampleZh": "學校因颱風而停課。",
+      "topic": "安全",
+      "tip": "配搭：a typhoon warning（颱風警告）"
+    },
+    {
+      "id": "p4-093",
+      "word": "adventure",
+      "ipa": "/ədˈventʃə/",
+      "pos": "名詞",
+      "meaning": "冒險；奇遇",
+      "example": "The children read a book about an adventure in the forest.",
+      "answer": "adventure",
+      "exampleZh": "孩子們讀了一本關於森林冒險的書。",
+      "topic": "旅遊",
+      "tip": "形容詞：adventurous"
+    },
+    {
+      "id": "p4-094",
+      "word": "observe",
+      "ipa": "/əbˈzɜːv/",
+      "pos": "動詞",
+      "meaning": "觀察",
+      "example": "We observe the stars through a telescope.",
+      "answer": "observe",
+      "exampleZh": "我們用望遠鏡觀察星星。",
+      "topic": "學習",
+      "tip": "名詞：observation"
+    },
+    {
+      "id": "p4-095",
+      "word": "predict",
+      "ipa": "/prɪˈdɪkt/",
+      "pos": "動詞",
+      "meaning": "預測",
+      "example": "Scientists use computers to predict the weather.",
+      "answer": "predict",
+      "exampleZh": "科學家用電腦預測天氣。",
+      "topic": "學習",
+      "tip": "名詞：prediction"
+    },
+    {
+      "id": "p4-096",
+      "word": "congratulate",
+      "ipa": "/kənˈɡrætʃəleɪt/",
+      "pos": "動詞",
+      "meaning": "祝賀；恭喜",
+      "example": "Let us congratulate Amy on winning the race.",
+      "answer": "congratulate",
+      "exampleZh": "讓我們恭喜 Amy 贏得比賽。",
+      "topic": "社交",
+      "tip": "配搭：congratulate someone on something"
+    },
+    {
+      "id": "p4-097",
+      "word": "grateful",
+      "ipa": "/ˈɡreɪtfl/",
+      "pos": "形容詞",
+      "meaning": "感激的",
+      "example": "I am grateful to my teacher for her help.",
+      "answer": "grateful",
+      "exampleZh": "我很感激老師的幫助。",
+      "topic": "品德",
+      "tip": "配搭：be grateful to someone for something"
+    },
+    {
+      "id": "p4-098",
+      "word": "exhausted",
+      "ipa": "/ɪɡˈzɔːstɪd/",
+      "pos": "形容詞",
+      "meaning": "筋疲力盡的",
+      "example": "The hikers felt exhausted after the long walk.",
+      "answer": "exhausted",
+      "exampleZh": "遠足人士走了很長的路後感到筋疲力盡。",
+      "topic": "健康",
+      "tip": "exhausted 比 tired 的程度更深"
+    },
+    {
+      "id": "p4-099",
+      "word": "spacious",
+      "ipa": "/ˈspeɪʃəs/",
+      "pos": "形容詞",
+      "meaning": "寬敞的",
+      "example": "My aunt lives in a bright and spacious flat.",
+      "answer": "spacious",
+      "exampleZh": "我的姑母住在一個明亮寬敞的單位。",
+      "topic": "生活",
+      "tip": "名詞：space；反義：cramped"
+    },
+    {
+      "id": "p4-100",
+      "word": "in the end",
+      "ipa": "/ɪn ði end/",
+      "pos": "副詞／片語",
+      "meaning": "最後；終於",
+      "example": "We got lost, but we found the station in the end.",
+      "answer": "in the end",
+      "exampleZh": "我們迷了路，但最後找到了車站。",
+      "topic": "片語",
+      "tip": "對比：at first（起初）"
     }
   ]
 }

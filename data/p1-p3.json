@@ -1048,6 +1048,126 @@
       "answer": "count",
       "exampleZh": "我們一起從一數到十吧。",
       "topic": "學習"
+    },
+    {
+      "id": "p1-091",
+      "word": "sister",
+      "ipa": "/ˈsɪstə/",
+      "pos": "名詞",
+      "meaning": "姐姐；妹妹",
+      "example": "My sister likes to play with dolls.",
+      "answer": "sister",
+      "exampleZh": "我的姐姐喜歡玩洋娃娃。",
+      "topic": "家庭",
+      "tip": "brother 指兄弟；sister 指姐妹"
+    },
+    {
+      "id": "p1-092",
+      "word": "scissors",
+      "ipa": "/ˈsɪzəz/",
+      "pos": "名詞",
+      "meaning": "剪刀",
+      "example": "Use the scissors to cut the paper.",
+      "answer": "scissors",
+      "exampleZh": "用剪刀剪紙。",
+      "topic": "文具",
+      "tip": "一把剪刀：a pair of scissors"
+    },
+    {
+      "id": "p1-093",
+      "word": "bread",
+      "ipa": "/bred/",
+      "pos": "名詞",
+      "meaning": "麵包",
+      "example": "I have bread and eggs for breakfast.",
+      "answer": "bread",
+      "exampleZh": "我早餐吃麵包和雞蛋。",
+      "topic": "飲食",
+      "tip": "不可數；一片麵包：a slice of bread"
+    },
+    {
+      "id": "p1-094",
+      "word": "monkey",
+      "ipa": "/ˈmʌŋki/",
+      "pos": "名詞",
+      "meaning": "猴子",
+      "example": "The monkey is eating a banana.",
+      "answer": "monkey",
+      "exampleZh": "那隻猴子正在吃香蕉。",
+      "topic": "動物",
+      "tip": "複數：monkeys"
+    },
+    {
+      "id": "p1-095",
+      "word": "climb",
+      "ipa": "/klaɪm/",
+      "pos": "動詞",
+      "meaning": "爬；攀爬",
+      "example": "Cats like to climb trees.",
+      "answer": "climb",
+      "exampleZh": "貓喜歡爬樹。",
+      "topic": "動作",
+      "tip": "字尾的 b 不發音"
+    },
+    {
+      "id": "p1-096",
+      "word": "catch",
+      "ipa": "/kætʃ/",
+      "pos": "動詞",
+      "meaning": "接住；抓住",
+      "example": "Can you catch this ball?",
+      "answer": "catch",
+      "exampleZh": "你能接住這個球嗎？",
+      "topic": "運動",
+      "tip": "過去式：caught"
+    },
+    {
+      "id": "p1-097",
+      "word": "tall",
+      "ipa": "/tɔːl/",
+      "pos": "形容詞",
+      "meaning": "高的",
+      "example": "The tree in our garden is tall.",
+      "answer": "tall",
+      "exampleZh": "我們花園裡的樹很高。",
+      "topic": "生活",
+      "tip": "反義：short"
+    },
+    {
+      "id": "p1-098",
+      "word": "scared",
+      "ipa": "/skeəd/",
+      "pos": "形容詞",
+      "meaning": "害怕的",
+      "example": "The little dog is scared of thunder.",
+      "answer": "scared",
+      "exampleZh": "這隻小狗害怕打雷。",
+      "topic": "情緒",
+      "tip": "配搭：be scared of"
+    },
+    {
+      "id": "p1-099",
+      "word": "often",
+      "ipa": "/ˈɒfn/",
+      "pos": "副詞／片語",
+      "meaning": "經常",
+      "example": "We often go to the beach on Sundays.",
+      "answer": "often",
+      "exampleZh": "我們星期日經常去沙灘。",
+      "topic": "頻率",
+      "tip": "放在一般動詞前、be 動詞後"
+    },
+    {
+      "id": "p1-100",
+      "word": "brush your teeth",
+      "ipa": "/brʌʃ jɔː tiːθ/",
+      "pos": "副詞／片語",
+      "meaning": "刷牙",
+      "example": "You should brush your teeth before bed.",
+      "answer": "brush your teeth",
+      "exampleZh": "你應該在睡前刷牙。",
+      "topic": "日常",
+      "tip": "teeth 是 tooth 的複數"
     }
   ]
 }

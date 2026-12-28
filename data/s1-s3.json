@@ -1059,6 +1059,126 @@
       "exampleZh": "學生應該利用免費的網上課程。",
       "topic": "片語",
       "tip": "也可指「佔某人便宜」"
+    },
+    {
+      "id": "s1-091",
+      "word": "hesitate",
+      "ipa": "/ˈhezɪteɪt/",
+      "pos": "動詞",
+      "meaning": "猶豫",
+      "example": "Do not hesitate to ask for help when you need it.",
+      "answer": "hesitate",
+      "exampleZh": "需要幫助時，不要猶豫，應該開口求助。",
+      "topic": "成長",
+      "tip": "配搭：hesitate to do something"
+    },
+    {
+      "id": "s1-092",
+      "word": "install",
+      "ipa": "/ɪnˈstɔːl/",
+      "pos": "動詞",
+      "meaning": "安裝",
+      "example": "Only install apps from trusted sources.",
+      "answer": "install",
+      "exampleZh": "只安裝來自可信來源的應用程式。",
+      "topic": "科技",
+      "tip": "名詞：installation；反義：uninstall"
+    },
+    {
+      "id": "s1-093",
+      "word": "verify",
+      "ipa": "/ˈverɪfaɪ/",
+      "pos": "動詞",
+      "meaning": "核實；查證",
+      "example": "Readers should verify online news before sharing it.",
+      "answer": "verify",
+      "exampleZh": "讀者在分享網上新聞前應該先核實。",
+      "topic": "社會",
+      "tip": "名詞：verification"
+    },
+    {
+      "id": "s1-094",
+      "word": "resist",
+      "ipa": "/rɪˈzɪst/",
+      "pos": "動詞",
+      "meaning": "抵抗；抵制",
+      "example": "It can be hard to resist the urge to check your phone.",
+      "answer": "resist",
+      "exampleZh": "有時很難抗拒查看手機的衝動。",
+      "topic": "成長",
+      "tip": "後接名詞或 V-ing"
+    },
+    {
+      "id": "s1-095",
+      "word": "empathy",
+      "ipa": "/ˈempəθi/",
+      "pos": "名詞",
+      "meaning": "同理心",
+      "example": "Listening to others can help us develop empathy.",
+      "answer": "empathy",
+      "exampleZh": "聆聽他人能幫助我們培養同理心。",
+      "topic": "品德",
+      "tip": "配搭：show empathy for someone"
+    },
+    {
+      "id": "s1-096",
+      "word": "rumour",
+      "ipa": "/ˈruːmə/",
+      "pos": "名詞",
+      "meaning": "謠言",
+      "example": "A false rumour spread quickly through the school.",
+      "answer": "rumour",
+      "exampleZh": "一則不實的謠言很快在學校傳開。",
+      "topic": "社會",
+      "tip": "英式拼寫 rumour；美式拼寫 rumor"
+    },
+    {
+      "id": "s1-097",
+      "word": "routine",
+      "ipa": "/ruːˈtiːn/",
+      "pos": "名詞",
+      "meaning": "常規；慣常程序",
+      "example": "A regular bedtime routine helps teenagers sleep better.",
+      "answer": "routine",
+      "exampleZh": "規律的睡前習慣有助青少年睡得更好。",
+      "topic": "生活",
+      "tip": "配搭：daily routine"
+    },
+    {
+      "id": "s1-098",
+      "word": "temporary",
+      "ipa": "/ˈtemprəri/",
+      "pos": "形容詞",
+      "meaning": "暫時的",
+      "example": "She found a temporary job during the summer.",
+      "answer": "temporary",
+      "exampleZh": "她在暑假找到一份臨時工作。",
+      "topic": "生活",
+      "tip": "反義：permanent"
+    },
+    {
+      "id": "s1-099",
+      "word": "renewable",
+      "ipa": "/rɪˈnjuːəbl/",
+      "pos": "形容詞",
+      "meaning": "可再生的",
+      "example": "Solar power is a renewable source of energy.",
+      "answer": "renewable",
+      "exampleZh": "太陽能是一種可再生能源。",
+      "topic": "環保",
+      "tip": "配搭：renewable energy"
+    },
+    {
+      "id": "s1-100",
+      "word": "as well as",
+      "ipa": "/əz wel əz/",
+      "pos": "副詞／片語",
+      "meaning": "以及；除……之外",
+      "example": "The course teaches coding as well as design.",
+      "answer": "as well as",
+      "exampleZh": "這門課程除了教授設計，也教授編程。",
+      "topic": "連接詞",
+      "tip": "後接動作時用 V-ing"
     }
   ]
 }

@@ -1068,6 +1068,126 @@
       "exampleZh": "公眾抗議能帶來政治變革。",
       "topic": "因果",
       "tip": "過去式：brought about"
+    },
+    {
+      "id": "s4-091",
+      "word": "perpetuate",
+      "ipa": "/pəˈpetʃueɪt/",
+      "pos": "動詞",
+      "meaning": "使持續；使延續",
+      "example": "Unequal access to education can perpetuate poverty.",
+      "answer": "perpetuate",
+      "exampleZh": "教育機會不平等會使貧窮問題持續下去。",
+      "topic": "社會",
+      "tip": "多用於負面事物，如 perpetuate inequality"
+    },
+    {
+      "id": "s4-092",
+      "word": "reconcile",
+      "ipa": "/ˈrekənsaɪl/",
+      "pos": "動詞",
+      "meaning": "調和；使一致",
+      "example": "Many parents struggle to reconcile work and family life.",
+      "answer": "reconcile",
+      "exampleZh": "許多父母難以兼顧工作和家庭生活。",
+      "topic": "議論",
+      "tip": "配搭：reconcile A with B；也可指「使和解」"
+    },
+    {
+      "id": "s4-093",
+      "word": "abolish",
+      "ipa": "/əˈbɒlɪʃ/",
+      "pos": "動詞",
+      "meaning": "廢除；廢止",
+      "example": "The government plans to abolish this outdated law.",
+      "answer": "abolish",
+      "exampleZh": "政府計劃廢除這條過時的法例。",
+      "topic": "政策",
+      "tip": "名詞：abolition"
+    },
+    {
+      "id": "s4-094",
+      "word": "correlate",
+      "ipa": "/ˈkɒrəleɪt/",
+      "pos": "動詞",
+      "meaning": "相互關聯；使相關",
+      "example": "Higher income may correlate with better access to healthcare.",
+      "answer": "correlate",
+      "exampleZh": "較高的收入可能與較容易獲得醫療服務有關。",
+      "topic": "數據",
+      "tip": "配搭：correlate with；相關不等於因果"
+    },
+    {
+      "id": "s4-095",
+      "word": "urbanisation",
+      "ipa": "/ˌɜːbənaɪˈzeɪʃn/",
+      "pos": "名詞",
+      "meaning": "城市化",
+      "example": "Rapid urbanisation has reduced the amount of farmland.",
+      "answer": "urbanisation",
+      "exampleZh": "快速城市化減少了農地的面積。",
+      "topic": "社會",
+      "tip": "英式拼寫用 -sation；美式常用 -zation"
+    },
+    {
+      "id": "s4-096",
+      "word": "integrity",
+      "ipa": "/ɪnˈteɡrəti/",
+      "pos": "名詞",
+      "meaning": "誠信；正直",
+      "example": "Journalists must show integrity when reporting the news.",
+      "answer": "integrity",
+      "exampleZh": "記者報道新聞時必須表現出誠信。",
+      "topic": "媒體",
+      "tip": "配搭：a person of integrity"
+    },
+    {
+      "id": "s4-097",
+      "word": "paradox",
+      "ipa": "/ˈpærədɒks/",
+      "pos": "名詞",
+      "meaning": "悖論；看似矛盾的情況",
+      "example": "It is a paradox that constant online contact can make people feel isolated.",
+      "answer": "paradox",
+      "exampleZh": "不斷在網上與人聯繫反而會令人感到孤立，這是一種矛盾的現象。",
+      "topic": "思辨",
+      "tip": "形容詞：paradoxical"
+    },
+    {
+      "id": "s4-098",
+      "word": "inherent",
+      "ipa": "/ɪnˈhɪərənt/",
+      "pos": "形容詞",
+      "meaning": "固有的；內在的",
+      "example": "There are risks inherent in every financial investment.",
+      "answer": "inherent",
+      "exampleZh": "每一項金融投資都有固有的風險。",
+      "topic": "學術",
+      "tip": "配搭：inherent in"
+    },
+    {
+      "id": "s4-099",
+      "word": "obsolete",
+      "ipa": "/ˈɒbsəliːt/",
+      "pos": "形容詞",
+      "meaning": "過時的；被淘汰的",
+      "example": "New technology can quickly make older devices obsolete.",
+      "answer": "obsolete",
+      "exampleZh": "新科技能令舊設備迅速被淘汰。",
+      "topic": "科技",
+      "tip": "常見配搭：become obsolete"
+    },
+    {
+      "id": "s4-100",
+      "word": "by and large",
+      "ipa": "/baɪ ən lɑːdʒ/",
+      "pos": "副詞／片語",
+      "meaning": "總體而言",
+      "example": "The new policy has, by and large, achieved its aims.",
+      "answer": "by and large",
+      "exampleZh": "總體而言，這項新政策已達到目標。",
+      "topic": "議論",
+      "tip": "同義：generally speaking"
     }
   ]
 }
