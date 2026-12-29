@@ -1188,6 +1188,126 @@
       "exampleZh": "總體而言，這項新政策已達到目標。",
       "topic": "議論",
       "tip": "同義：generally speaking"
+    },
+    {
+      "id": "s4-101",
+      "word": "proliferation",
+      "ipa": "/prəˌlɪfəˈreɪʃn/",
+      "pos": "名詞",
+      "meaning": "激增；擴散",
+      "example": "The proliferation of smartphones has changed how children communicate.",
+      "answer": "proliferation",
+      "exampleZh": "智能手機的激增改變了兒童溝通的方式。",
+      "topic": "科技",
+      "tip": "動詞：proliferate；配搭：the proliferation of"
+    },
+    {
+      "id": "s4-102",
+      "word": "precedent",
+      "ipa": "/ˈpresɪdənt/",
+      "pos": "名詞",
+      "meaning": "先例",
+      "example": "This ruling could set a precedent for future cases.",
+      "answer": "precedent",
+      "exampleZh": "這項裁決可能為日後的案件訂立先例。",
+      "topic": "政策",
+      "tip": "配搭：set a precedent（開創先例）"
+    },
+    {
+      "id": "s4-103",
+      "word": "inflation",
+      "ipa": "/ɪnˈfleɪʃn/",
+      "pos": "名詞",
+      "meaning": "通貨膨脹",
+      "example": "Rising inflation reduces the purchasing power of households.",
+      "answer": "inflation",
+      "exampleZh": "通脹上升會削弱家庭的購買力。",
+      "topic": "經濟",
+      "tip": "反義：deflation（通貨緊縮）"
+    },
+    {
+      "id": "s4-104",
+      "word": "curtail",
+      "ipa": "/kɜːˈteɪl/",
+      "pos": "動詞",
+      "meaning": "削減；限制",
+      "example": "Critics argue that the proposal would curtail freedom of speech.",
+      "answer": "curtail",
+      "exampleZh": "批評者認為這項建議會限制言論自由。",
+      "topic": "政策",
+      "tip": "重音在第二個音節；近義：restrict"
+    },
+    {
+      "id": "s4-105",
+      "word": "endorse",
+      "ipa": "/ɪnˈdɔːs/",
+      "pos": "動詞",
+      "meaning": "支持；贊同",
+      "example": "Several experts endorse the proposed reforms.",
+      "answer": "endorse",
+      "exampleZh": "幾位專家支持擬議的改革。",
+      "topic": "議論",
+      "tip": "名詞：endorsement；也可指名人代言"
+    },
+    {
+      "id": "s4-106",
+      "word": "marginalise",
+      "ipa": "/ˈmɑːdʒɪnəlaɪz/",
+      "pos": "動詞",
+      "meaning": "使邊緣化",
+      "example": "Digital-only services may marginalise older people.",
+      "answer": "marginalise",
+      "exampleZh": "只提供數碼服務，可能會使長者被邊緣化。",
+      "topic": "社會",
+      "tip": "英式拼寫 marginalise；美式拼寫 marginalize"
+    },
+    {
+      "id": "s4-107",
+      "word": "complacent",
+      "ipa": "/kəmˈpleɪsnt/",
+      "pos": "形容詞",
+      "meaning": "自滿的；安於現狀的",
+      "example": "Successful teams should not become complacent after a victory.",
+      "answer": "complacent",
+      "exampleZh": "成功的隊伍不應在獲勝後自滿。",
+      "topic": "思辨",
+      "tip": "名詞：complacency；帶有負面意思"
+    },
+    {
+      "id": "s4-108",
+      "word": "plausible",
+      "ipa": "/ˈplɔːzəbl/",
+      "pos": "形容詞",
+      "meaning": "看似合理的；貌似可信的",
+      "example": "The researcher offered a plausible explanation for the results.",
+      "answer": "plausible",
+      "exampleZh": "研究人員為這些結果提出了一個貌似合理的解釋。",
+      "topic": "學術",
+      "tip": "反義：implausible；看似合理仍需證據支持"
+    },
+    {
+      "id": "s4-109",
+      "word": "arbitrary",
+      "ipa": "/ˈɑːbɪtrəri/",
+      "pos": "形容詞",
+      "meaning": "武斷的；隨意的",
+      "example": "The committee should not make arbitrary decisions without clear rules.",
+      "answer": "arbitrary",
+      "exampleZh": "委員會不應在沒有明確規則的情況下作出武斷的決定。",
+      "topic": "政策",
+      "tip": "名詞：arbitrariness；對比：reasonable（合理的）"
+    },
+    {
+      "id": "s4-110",
+      "word": "conversely",
+      "ipa": "/ˈkɒnvɜːsli/",
+      "pos": "副詞／片語",
+      "meaning": "相反地",
+      "example": "Regular reading expands vocabulary; conversely, a wider vocabulary makes reading easier.",
+      "answer": "conversely",
+      "exampleZh": "經常閱讀能擴充詞彙；反過來說，詞彙更豐富也令閱讀更容易。",
+      "topic": "議論",
+      "tip": "用於引出相反或對應的情況，通常後接逗號"
     }
   ]
 }

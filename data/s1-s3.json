@@ -1179,6 +1179,126 @@
       "exampleZh": "這門課程除了教授設計，也教授編程。",
       "topic": "連接詞",
       "tip": "後接動作時用 V-ing"
+    },
+    {
+      "id": "s1-101",
+      "word": "feedback",
+      "ipa": "/ˈfiːdbæk/",
+      "pos": "名詞",
+      "meaning": "意見回饋；反饋",
+      "example": "The teacher gave us useful feedback on our essays.",
+      "answer": "feedback",
+      "exampleZh": "老師就我們的文章提供了有用的意見。",
+      "topic": "學習",
+      "tip": "不可數；一則回饋：a piece of feedback"
+    },
+    {
+      "id": "s1-102",
+      "word": "reputation",
+      "ipa": "/ˌrepjuˈteɪʃn/",
+      "pos": "名詞",
+      "meaning": "名聲；聲譽",
+      "example": "The school has a good reputation for science education.",
+      "answer": "reputation",
+      "exampleZh": "這間學校以科學教育見稱。",
+      "topic": "社會",
+      "tip": "配搭：have a good reputation for something"
+    },
+    {
+      "id": "s1-103",
+      "word": "nutrition",
+      "ipa": "/njuˈtrɪʃn/",
+      "pos": "名詞",
+      "meaning": "營養",
+      "example": "Good nutrition is important for growing teenagers.",
+      "answer": "nutrition",
+      "exampleZh": "良好的營養對成長中的青少年很重要。",
+      "topic": "健康",
+      "tip": "不可數；形容詞：nutritious（有營養的）"
+    },
+    {
+      "id": "s1-104",
+      "word": "postpone",
+      "ipa": "/pəʊstˈpəʊn/",
+      "pos": "動詞",
+      "meaning": "延期；延遲",
+      "example": "The school decided to postpone the sports day because of the rain.",
+      "answer": "postpone",
+      "exampleZh": "學校因下雨而決定延期舉行陸運會。",
+      "topic": "校園",
+      "tip": "配搭：postpone doing something；後接 V-ing"
+    },
+    {
+      "id": "s1-105",
+      "word": "interpret",
+      "ipa": "/ɪnˈtɜːprɪt/",
+      "pos": "動詞",
+      "meaning": "理解；詮釋",
+      "example": "Different readers may interpret the ending in different ways.",
+      "answer": "interpret",
+      "exampleZh": "不同的讀者可能以不同方式理解這個結局。",
+      "topic": "學習",
+      "tip": "名詞：interpretation；也可指「口譯」"
+    },
+    {
+      "id": "s1-106",
+      "word": "subscribe",
+      "ipa": "/səbˈskraɪb/",
+      "pos": "動詞",
+      "meaning": "訂閱",
+      "example": "You can subscribe to this channel for free.",
+      "answer": "subscribe",
+      "exampleZh": "你可以免費訂閱這個頻道。",
+      "topic": "科技",
+      "tip": "配搭：subscribe to something；不可省略 to"
+    },
+    {
+      "id": "s1-107",
+      "word": "optimistic",
+      "ipa": "/ˌɒptɪˈmɪstɪk/",
+      "pos": "形容詞",
+      "meaning": "樂觀的",
+      "example": "She remains optimistic about her future.",
+      "answer": "optimistic",
+      "exampleZh": "她仍然對自己的未來感到樂觀。",
+      "topic": "性格",
+      "tip": "反義：pessimistic；配搭：be optimistic about"
+    },
+    {
+      "id": "s1-108",
+      "word": "artificial",
+      "ipa": "/ˌɑːtɪˈfɪʃl/",
+      "pos": "形容詞",
+      "meaning": "人造的；人工的",
+      "example": "This drink contains no artificial colours.",
+      "answer": "artificial",
+      "exampleZh": "這款飲品不含人造色素。",
+      "topic": "生活",
+      "tip": "反義：natural；常見詞組：artificial intelligence"
+    },
+    {
+      "id": "s1-109",
+      "word": "excessive",
+      "ipa": "/ɪkˈsesɪv/",
+      "pos": "形容詞",
+      "meaning": "過度的",
+      "example": "Teenagers' health can suffer from excessive screen time.",
+      "answer": "excessive",
+      "exampleZh": "青少年的健康可能因過度使用電子屏幕而受損。",
+      "topic": "健康",
+      "tip": "名詞：excess；表示超出合理程度"
+    },
+    {
+      "id": "s1-110",
+      "word": "in spite of",
+      "ipa": "/ɪn spaɪt ɒv/",
+      "pos": "副詞／片語",
+      "meaning": "儘管；雖然",
+      "example": "They continued the match in spite of the strong wind.",
+      "answer": "in spite of",
+      "exampleZh": "儘管風勢強勁，他們仍繼續比賽。",
+      "topic": "連接詞",
+      "tip": "後接名詞或 V-ing，意思與 despite 相同"
     }
   ]
 }

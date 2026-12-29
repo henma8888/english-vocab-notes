@@ -1168,6 +1168,126 @@
       "exampleZh": "你應該在睡前刷牙。",
       "topic": "日常",
       "tip": "teeth 是 tooth 的複數"
+    },
+    {
+      "id": "p1-101",
+      "word": "grandfather",
+      "ipa": "/ˈɡrænfɑːðə/",
+      "pos": "名詞",
+      "meaning": "祖父；外祖父",
+      "example": "My grandfather likes to tell funny stories.",
+      "answer": "grandfather",
+      "exampleZh": "我的祖父喜歡說有趣的故事。",
+      "topic": "家庭",
+      "tip": "grandfather 可簡稱 grandpa；對應的女性長輩是 grandmother"
+    },
+    {
+      "id": "p1-102",
+      "word": "sandwich",
+      "ipa": "/ˈsænwɪtʃ/",
+      "pos": "名詞",
+      "meaning": "三文治",
+      "example": "I have a cheese sandwich for lunch.",
+      "answer": "sandwich",
+      "exampleZh": "我午餐吃一個芝士三文治。",
+      "topic": "飲食",
+      "tip": "複數加 -es：sandwiches"
+    },
+    {
+      "id": "p1-103",
+      "word": "butterfly",
+      "ipa": "/ˈbʌtəflaɪ/",
+      "pos": "名詞",
+      "meaning": "蝴蝶",
+      "example": "Look at the yellow butterfly on that flower.",
+      "answer": "butterfly",
+      "exampleZh": "看那朵花上的黃色蝴蝶。",
+      "topic": "動物",
+      "tip": "複數把 y 改為 -ies：butterflies"
+    },
+    {
+      "id": "p1-104",
+      "word": "carry",
+      "ipa": "/ˈkæri/",
+      "pos": "動詞",
+      "meaning": "拿；提；搬",
+      "example": "Can you carry this box for me?",
+      "answer": "carry",
+      "exampleZh": "你能替我搬這個盒子嗎？",
+      "topic": "動作",
+      "tip": "第三人稱單數把 y 改為 -ies：carries"
+    },
+    {
+      "id": "p1-105",
+      "word": "throw",
+      "ipa": "/θrəʊ/",
+      "pos": "動詞",
+      "meaning": "拋；擲",
+      "example": "Please throw the ball to me.",
+      "answer": "throw",
+      "exampleZh": "請把球拋給我。",
+      "topic": "運動",
+      "tip": "過去式：threw；過去分詞：thrown"
+    },
+    {
+      "id": "p1-106",
+      "word": "laugh",
+      "ipa": "/lɑːf/",
+      "pos": "動詞",
+      "meaning": "笑",
+      "example": "Funny cartoons make me laugh.",
+      "answer": "laugh",
+      "exampleZh": "有趣的卡通片令我發笑。",
+      "topic": "情緒",
+      "tip": "gh 在這個字中讀 /f/；smile 是微笑"
+    },
+    {
+      "id": "p1-107",
+      "word": "sour",
+      "ipa": "/ˈsaʊə/",
+      "pos": "形容詞",
+      "meaning": "酸的",
+      "example": "This lemon tastes sour.",
+      "answer": "sour",
+      "exampleZh": "這個檸檬嘗起來很酸。",
+      "topic": "感覺",
+      "tip": "反義：sweet（甜的）"
+    },
+    {
+      "id": "p1-108",
+      "word": "soft",
+      "ipa": "/sɒft/",
+      "pos": "形容詞",
+      "meaning": "柔軟的",
+      "example": "The kitten has soft white fur.",
+      "answer": "soft",
+      "exampleZh": "這隻小貓有柔軟的白色毛。",
+      "topic": "感覺",
+      "tip": "表示觸感時，反義詞是 hard（堅硬的）"
+    },
+    {
+      "id": "p1-109",
+      "word": "snowy",
+      "ipa": "/ˈsnəʊi/",
+      "pos": "形容詞",
+      "meaning": "下雪的",
+      "example": "It is a snowy day in the mountains.",
+      "answer": "snowy",
+      "exampleZh": "山區今天下雪。",
+      "topic": "天氣",
+      "tip": "snow（雪）加 -y 變成 snowy"
+    },
+    {
+      "id": "p1-110",
+      "word": "after school",
+      "ipa": "/ˈɑːftə skuːl/",
+      "pos": "副詞／片語",
+      "meaning": "放學後",
+      "example": "We play football in the park after school.",
+      "answer": "after school",
+      "exampleZh": "我們放學後在公園踢足球。",
+      "topic": "時間",
+      "tip": "對比：before school（上課前）"
     }
   ]
 }

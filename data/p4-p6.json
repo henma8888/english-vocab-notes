@@ -1181,6 +1181,126 @@
       "exampleZh": "我們迷了路，但最後找到了車站。",
       "topic": "片語",
       "tip": "對比：at first（起初）"
+    },
+    {
+      "id": "p4-101",
+      "word": "habitat",
+      "ipa": "/ˈhæbɪtæt/",
+      "pos": "名詞",
+      "meaning": "棲息地",
+      "example": "The forest is the natural habitat of many birds.",
+      "answer": "habitat",
+      "exampleZh": "森林是許多雀鳥的天然棲息地。",
+      "topic": "環保",
+      "tip": "配搭：natural habitat（天然棲息地）"
+    },
+    {
+      "id": "p4-102",
+      "word": "instrument",
+      "ipa": "/ˈɪnstrəmənt/",
+      "pos": "名詞",
+      "meaning": "樂器；工具",
+      "example": "Which musical instrument do you play?",
+      "answer": "instrument",
+      "exampleZh": "你會演奏哪一種樂器？",
+      "topic": "興趣",
+      "tip": "配搭：play a musical instrument"
+    },
+    {
+      "id": "p4-103",
+      "word": "harbour",
+      "ipa": "/ˈhɑːbə/",
+      "pos": "名詞",
+      "meaning": "海港；港口",
+      "example": "We can see many boats in the harbour.",
+      "answer": "harbour",
+      "exampleZh": "我們可以看到海港裡有很多船。",
+      "topic": "地點",
+      "tip": "英式拼寫 harbour；美式拼寫 harbor"
+    },
+    {
+      "id": "p4-104",
+      "word": "measure",
+      "ipa": "/ˈmeʒə/",
+      "pos": "動詞",
+      "meaning": "測量；量度",
+      "example": "Use a ruler to measure the length of the book.",
+      "answer": "measure",
+      "exampleZh": "用間尺量度這本書的長度。",
+      "topic": "學習",
+      "tip": "名詞：measurement"
+    },
+    {
+      "id": "p4-105",
+      "word": "invent",
+      "ipa": "/ɪnˈvent/",
+      "pos": "動詞",
+      "meaning": "發明",
+      "example": "The students want to invent a machine that sorts rubbish.",
+      "answer": "invent",
+      "exampleZh": "學生們想發明一部能分類垃圾的機器。",
+      "topic": "學習",
+      "tip": "invent 是發明新事物；discover 是發現原本已存在的事物"
+    },
+    {
+      "id": "p4-106",
+      "word": "whisper",
+      "ipa": "/ˈwɪspə/",
+      "pos": "動詞",
+      "meaning": "低聲說；耳語",
+      "example": "Please whisper when the baby is sleeping.",
+      "answer": "whisper",
+      "exampleZh": "嬰兒睡覺時請低聲說話。",
+      "topic": "溝通",
+      "tip": "配搭：whisper to someone（向某人耳語）"
+    },
+    {
+      "id": "p4-107",
+      "word": "bitter",
+      "ipa": "/ˈbɪtə/",
+      "pos": "形容詞",
+      "meaning": "苦的",
+      "example": "This kind of medicine tastes bitter.",
+      "answer": "bitter",
+      "exampleZh": "這種藥嘗起來是苦的。",
+      "topic": "飲食",
+      "tip": "對比：sweet（甜的）、sour（酸的）"
+    },
+    {
+      "id": "p4-108",
+      "word": "slippery",
+      "ipa": "/ˈslɪpəri/",
+      "pos": "形容詞",
+      "meaning": "滑的",
+      "example": "The floor is slippery after the rain.",
+      "answer": "slippery",
+      "exampleZh": "下雨後地面很滑。",
+      "topic": "安全",
+      "tip": "動詞：slip（滑倒）；拼寫有兩個 p"
+    },
+    {
+      "id": "p4-109",
+      "word": "modest",
+      "ipa": "/ˈmɒdɪst/",
+      "pos": "形容詞",
+      "meaning": "謙虛的",
+      "example": "The winner was modest about her success.",
+      "answer": "modest",
+      "exampleZh": "那位勝出者對自己的成功表現得很謙虛。",
+      "topic": "品德",
+      "tip": "名詞：modesty；配搭：be modest about something"
+    },
+    {
+      "id": "p4-110",
+      "word": "suddenly",
+      "ipa": "/ˈsʌdənli/",
+      "pos": "副詞／片語",
+      "meaning": "突然",
+      "example": "The sky suddenly turned dark.",
+      "answer": "suddenly",
+      "exampleZh": "天空突然變暗了。",
+      "topic": "日常",
+      "tip": "sudden（突然的）加 -ly 變成副詞"
     }
   ]
 }
