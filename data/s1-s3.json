@@ -1299,6 +1299,126 @@
       "exampleZh": "儘管風勢強勁，他們仍繼續比賽。",
       "topic": "連接詞",
       "tip": "後接名詞或 V-ing，意思與 despite 相同"
+    },
+    {
+      "id": "s1-111",
+      "word": "deadline",
+      "ipa": "/ˈdedlaɪn/",
+      "pos": "名詞",
+      "meaning": "截止日期；限期",
+      "example": "You must finish the project before Friday's deadline.",
+      "answer": "deadline",
+      "exampleZh": "你必須在星期五的限期前完成這個專題。",
+      "topic": "校園",
+      "tip": "配搭：meet a deadline（趕及限期）；miss a deadline（錯過限期）"
+    },
+    {
+      "id": "s1-112",
+      "word": "algorithm",
+      "ipa": "/ˈælɡərɪðəm/",
+      "pos": "名詞",
+      "meaning": "演算法；算法",
+      "example": "This app uses an algorithm to recommend videos.",
+      "answer": "algorithm",
+      "exampleZh": "這個應用程式使用演算法來推薦影片。",
+      "topic": "科技",
+      "tip": "演算法是用來解決問題或完成任務的一系列步驟"
+    },
+    {
+      "id": "s1-113",
+      "word": "qualification",
+      "ipa": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "pos": "名詞",
+      "meaning": "資格；學歷；資歷",
+      "example": "A teaching qualification is required for this job.",
+      "answer": "qualification",
+      "exampleZh": "這份工作要求申請者具備教師資格。",
+      "topic": "成長",
+      "tip": "動詞：qualify；常用複數：qualifications"
+    },
+    {
+      "id": "s1-114",
+      "word": "negotiate",
+      "ipa": "/nəˈɡəʊʃieɪt/",
+      "pos": "動詞",
+      "meaning": "談判；協商",
+      "example": "The two sides will negotiate a new agreement next week.",
+      "answer": "negotiate",
+      "exampleZh": "雙方將於下星期協商一項新協議。",
+      "topic": "溝通",
+      "tip": "配搭：negotiate with someone；名詞：negotiation"
+    },
+    {
+      "id": "s1-115",
+      "word": "tolerate",
+      "ipa": "/ˈtɒləreɪt/",
+      "pos": "動詞",
+      "meaning": "容忍；忍受",
+      "example": "Our school does not tolerate cheating in tests.",
+      "answer": "tolerate",
+      "exampleZh": "我們學校不容忍測驗作弊。",
+      "topic": "品德",
+      "tip": "後接名詞或 V-ing；名詞：tolerance"
+    },
+    {
+      "id": "s1-116",
+      "word": "analyse",
+      "ipa": "/ˈænəlaɪz/",
+      "pos": "動詞",
+      "meaning": "分析",
+      "example": "Students need to analyse the survey results.",
+      "answer": "analyse",
+      "exampleZh": "學生需要分析調查結果。",
+      "topic": "學習",
+      "tip": "英式拼寫 analyse；美式拼寫 analyze；名詞：analysis"
+    },
+    {
+      "id": "s1-117",
+      "word": "impulsive",
+      "ipa": "/ɪmˈpʌlsɪv/",
+      "pos": "形容詞",
+      "meaning": "衝動的",
+      "example": "It was impulsive of him to buy the phone without saving enough money.",
+      "answer": "impulsive",
+      "exampleZh": "他還沒儲夠錢就買這部手機，實在很衝動。",
+      "topic": "性格",
+      "tip": "指未考慮後果便行動；名詞：impulse（衝動）"
+    },
+    {
+      "id": "s1-118",
+      "word": "accessible",
+      "ipa": "/əkˈsesəbl/",
+      "pos": "形容詞",
+      "meaning": "方便到達的；易於使用的；可取得的",
+      "example": "The library should be accessible to wheelchair users.",
+      "answer": "accessible",
+      "exampleZh": "圖書館應該方便輪椅使用者進出。",
+      "topic": "社會",
+      "tip": "配搭：accessible to someone；名詞：access"
+    },
+    {
+      "id": "s1-119",
+      "word": "compulsory",
+      "ipa": "/kəmˈpʌlsəri/",
+      "pos": "形容詞",
+      "meaning": "必修的；必須的；強制的",
+      "example": "Attending the safety workshop is compulsory for all students.",
+      "answer": "compulsory",
+      "exampleZh": "全體學生都必須參加這個安全工作坊。",
+      "topic": "校園",
+      "tip": "反義：optional（自選的）；不要與 compulsive（難以自控的）混淆"
+    },
+    {
+      "id": "s1-120",
+      "word": "as long as",
+      "ipa": "/əz lɒŋ əz/",
+      "pos": "副詞／片語",
+      "meaning": "只要；在……的條件下",
+      "example": "You can borrow my tablet as long as you return it tomorrow.",
+      "answer": "as long as",
+      "exampleZh": "只要你明天歸還，就可以借我的平板電腦。",
+      "topic": "連接詞",
+      "tip": "引導表示條件的子句，後面接主語和動詞"
     }
   ]
 }

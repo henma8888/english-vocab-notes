@@ -1308,6 +1308,126 @@
       "exampleZh": "經常閱讀能擴充詞彙；反過來說，詞彙更豐富也令閱讀更容易。",
       "topic": "議論",
       "tip": "用於引出相反或對應的情況，通常後接逗號"
+    },
+    {
+      "id": "s4-111",
+      "word": "disparity",
+      "ipa": "/dɪˈspærəti/",
+      "pos": "名詞",
+      "meaning": "差距；差異懸殊",
+      "example": "There is a wide disparity between the incomes of urban and rural households.",
+      "answer": "disparity",
+      "exampleZh": "城市與農村家庭的收入存在很大差距。",
+      "topic": "經濟",
+      "tip": "常用配搭：wide disparity between A and B"
+    },
+    {
+      "id": "s4-112",
+      "word": "bureaucracy",
+      "ipa": "/bjʊəˈrɒkrəsi/",
+      "pos": "名詞",
+      "meaning": "官僚制度；官僚作風",
+      "example": "Small businesses often struggle with excessive government bureaucracy.",
+      "answer": "bureaucracy",
+      "exampleZh": "小型企業常常難以應付政府過多的官僚程序。",
+      "topic": "政策",
+      "tip": "形容詞：bureaucratic；bureaucracy 的重音在第二個音節"
+    },
+    {
+      "id": "s4-113",
+      "word": "cohesion",
+      "ipa": "/kəʊˈhiːʒn/",
+      "pos": "名詞",
+      "meaning": "凝聚力；團結",
+      "example": "Community activities can strengthen social cohesion.",
+      "answer": "cohesion",
+      "exampleZh": "社區活動可以加強社會凝聚力。",
+      "topic": "社會",
+      "tip": "形容詞：cohesive；常見詞組：social cohesion"
+    },
+    {
+      "id": "s4-114",
+      "word": "jeopardise",
+      "ipa": "/ˈdʒepədaɪz/",
+      "pos": "動詞",
+      "meaning": "危及；危害",
+      "example": "Spreading false information can jeopardise public safety.",
+      "answer": "jeopardise",
+      "exampleZh": "散播虛假資訊可能危及公眾安全。",
+      "topic": "媒體",
+      "tip": "英式拼寫 jeopardise；美式拼寫 jeopardize"
+    },
+    {
+      "id": "s4-115",
+      "word": "prioritise",
+      "ipa": "/praɪˈɒrɪtaɪz/",
+      "pos": "動詞",
+      "meaning": "優先處理；優先考慮",
+      "example": "Hospitals must prioritise patients who need urgent treatment.",
+      "answer": "prioritise",
+      "exampleZh": "醫院必須優先處理急需治療的病人。",
+      "topic": "健康",
+      "tip": "名詞：priority；後面接需要優先考慮的人或事物"
+    },
+    {
+      "id": "s4-116",
+      "word": "formulate",
+      "ipa": "/ˈfɔːmjəleɪt/",
+      "pos": "動詞",
+      "meaning": "制定；構思",
+      "example": "Policymakers should consult residents before they formulate new rules.",
+      "answer": "formulate",
+      "exampleZh": "政策制定者應先諮詢居民，再制定新規則。",
+      "topic": "政策",
+      "tip": "常見配搭：formulate a plan、formulate a policy"
+    },
+    {
+      "id": "s4-117",
+      "word": "indispensable",
+      "ipa": "/ˌɪndɪˈspensəbl/",
+      "pos": "形容詞",
+      "meaning": "不可或缺的；必不可少的",
+      "example": "Clean drinking water is indispensable to human life.",
+      "answer": "indispensable",
+      "exampleZh": "清潔的飲用水對人類生活不可或缺。",
+      "topic": "議題",
+      "tip": "配搭：indispensable to 或 indispensable for；反義：dispensable"
+    },
+    {
+      "id": "s4-118",
+      "word": "meticulous",
+      "ipa": "/məˈtɪkjələs/",
+      "pos": "形容詞",
+      "meaning": "一絲不苟的；極為仔細的",
+      "example": "The scientist kept meticulous records of every trial.",
+      "answer": "meticulous",
+      "exampleZh": "這位科學家對每次試驗都作了極為仔細的記錄。",
+      "topic": "學術",
+      "tip": "比 careful 語氣更強，強調留意每一個細節"
+    },
+    {
+      "id": "s4-119",
+      "word": "superficial",
+      "ipa": "/ˌsuːpəˈfɪʃl/",
+      "pos": "形容詞",
+      "meaning": "表面的；膚淺的",
+      "example": "A superficial reading may miss the author's main message.",
+      "answer": "superficial",
+      "exampleZh": "只作表面閱讀，可能會忽略作者想表達的主要訊息。",
+      "topic": "思辨",
+      "tip": "反義：thorough（深入透徹的）；名詞：surface（表面）"
+    },
+    {
+      "id": "s4-120",
+      "word": "all things considered",
+      "ipa": "/ˌɔːl θɪŋz kənˈsɪdəd/",
+      "pos": "副詞／片語",
+      "meaning": "總體考慮；綜合各方面來看",
+      "example": "The new transport scheme is, all things considered, worth supporting.",
+      "answer": "all things considered",
+      "exampleZh": "綜合各方面來看，這項新交通計劃值得支持。",
+      "topic": "議論",
+      "tip": "用於總結論點，表示已衡量正反各方面"
     }
   ]
 }

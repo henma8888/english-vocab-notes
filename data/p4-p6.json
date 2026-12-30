@@ -1301,6 +1301,126 @@
       "exampleZh": "天空突然變暗了。",
       "topic": "日常",
       "tip": "sudden（突然的）加 -ly 變成副詞"
+    },
+    {
+      "id": "p4-111",
+      "word": "lantern",
+      "ipa": "/ˈlæntən/",
+      "pos": "名詞",
+      "meaning": "燈籠",
+      "example": "Grandma gave me a paper lantern for the Mid-Autumn Festival.",
+      "answer": "lantern",
+      "exampleZh": "祖母送了我一個紙燈籠過中秋節。",
+      "topic": "節日",
+      "tip": "常見詞組：paper lantern（紙燈籠）"
+    },
+    {
+      "id": "p4-112",
+      "word": "pedestrian",
+      "ipa": "/pəˈdestriən/",
+      "pos": "名詞",
+      "meaning": "行人",
+      "example": "Every pedestrian must wait for the green light here.",
+      "answer": "pedestrian",
+      "exampleZh": "每位行人都必須在這裡等候綠燈。",
+      "topic": "交通",
+      "tip": "配搭：pedestrian crossing（行人過路處）"
+    },
+    {
+      "id": "p4-113",
+      "word": "catalogue",
+      "ipa": "/ˈkætəlɒɡ/",
+      "pos": "名詞",
+      "meaning": "目錄",
+      "example": "I looked up the storybook in the library catalogue.",
+      "answer": "catalogue",
+      "exampleZh": "我在圖書館目錄中查閱這本故事書。",
+      "topic": "學習",
+      "tip": "英式拼寫常見 catalogue；美式拼寫常見 catalog"
+    },
+    {
+      "id": "p4-114",
+      "word": "decorate",
+      "ipa": "/ˈdekəreɪt/",
+      "pos": "動詞",
+      "meaning": "裝飾；佈置",
+      "example": "We will decorate our classroom for Christmas.",
+      "answer": "decorate",
+      "exampleZh": "我們會為聖誕節佈置課室。",
+      "topic": "校園",
+      "tip": "名詞：decoration；配搭：decorate something with something"
+    },
+    {
+      "id": "p4-115",
+      "word": "memorise",
+      "ipa": "/ˈmeməraɪz/",
+      "pos": "動詞",
+      "meaning": "背誦；記住",
+      "example": "Try to memorise these new words before the test.",
+      "answer": "memorise",
+      "exampleZh": "測驗前試著背誦這些生詞。",
+      "topic": "學習",
+      "tip": "memorise 是刻意把內容記下來；remember 是記得"
+    },
+    {
+      "id": "p4-116",
+      "word": "accompany",
+      "ipa": "/əˈkʌmpəni/",
+      "pos": "動詞",
+      "meaning": "陪同；伴隨",
+      "example": "Parents can accompany their children on the school trip.",
+      "answer": "accompany",
+      "exampleZh": "家長可以陪同子女參加學校旅行。",
+      "topic": "社交",
+      "tip": "直接接賓語，後面不用加 with：accompany someone"
+    },
+    {
+      "id": "p4-117",
+      "word": "fragile",
+      "ipa": "/ˈfrædʒaɪl/",
+      "pos": "形容詞",
+      "meaning": "易碎的；脆弱的",
+      "example": "Handle this fragile glass vase with care.",
+      "answer": "fragile",
+      "exampleZh": "請小心搬動這個易碎的玻璃花瓶。",
+      "topic": "安全",
+      "tip": "箱上寫著 Fragile，表示內有易碎物品"
+    },
+    {
+      "id": "p4-118",
+      "word": "punctual",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "pos": "形容詞",
+      "meaning": "準時的；守時的",
+      "example": "Our captain is always punctual for training.",
+      "answer": "punctual",
+      "exampleZh": "我們的隊長每次訓練都準時到。",
+      "topic": "品德",
+      "tip": "名詞：punctuality（守時）；近義表達：on time（準時）"
+    },
+    {
+      "id": "p4-119",
+      "word": "enormous",
+      "ipa": "/ɪˈnɔːməs/",
+      "pos": "形容詞",
+      "meaning": "巨大的；龐大的",
+      "example": "An enormous whale swam past our boat.",
+      "answer": "enormous",
+      "exampleZh": "一條巨大的鯨魚游過我們的船旁。",
+      "topic": "旅遊",
+      "tip": "意思是 very big；反義：tiny（極小的）"
+    },
+    {
+      "id": "p4-120",
+      "word": "gradually",
+      "ipa": "/ˈɡrædʒuəli/",
+      "pos": "副詞／片語",
+      "meaning": "逐漸地；漸漸地",
+      "example": "The snow gradually disappeared as the sun came out.",
+      "answer": "gradually",
+      "exampleZh": "太陽出來後，雪漸漸消失了。",
+      "topic": "日常",
+      "tip": "對比：suddenly（突然）；形容詞：gradual"
     }
   ]
 }

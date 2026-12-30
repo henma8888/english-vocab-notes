@@ -1288,6 +1288,126 @@
       "exampleZh": "我們放學後在公園踢足球。",
       "topic": "時間",
       "tip": "對比：before school（上課前）"
+    },
+    {
+      "id": "p1-111",
+      "word": "cousin",
+      "ipa": "/ˈkʌzn/",
+      "pos": "名詞",
+      "meaning": "堂兄弟姊妹；表兄弟姊妹",
+      "example": "My cousin is coming to our house today.",
+      "answer": "cousin",
+      "exampleZh": "我的表親今天會來我們家。",
+      "topic": "家庭",
+      "tip": "cousin 男女通用；可說 male cousin 或 female cousin"
+    },
+    {
+      "id": "p1-112",
+      "word": "window",
+      "ipa": "/ˈwɪndəʊ/",
+      "pos": "名詞",
+      "meaning": "窗；窗戶",
+      "example": "There is a cat sitting by the window.",
+      "answer": "window",
+      "exampleZh": "有一隻貓坐在窗邊。",
+      "topic": "生活",
+      "tip": "配搭：open the window（開窗）"
+    },
+    {
+      "id": "p1-113",
+      "word": "watermelon",
+      "ipa": "/ˈwɔːtəˌmelən/",
+      "pos": "名詞",
+      "meaning": "西瓜",
+      "example": "We eat cold watermelon in summer.",
+      "answer": "watermelon",
+      "exampleZh": "我們夏天吃冰涼的西瓜。",
+      "topic": "飲食",
+      "tip": "由 water（水）和 melon（瓜）組成"
+    },
+    {
+      "id": "p1-114",
+      "word": "fold",
+      "ipa": "/fəʊld/",
+      "pos": "動詞",
+      "meaning": "摺疊；摺",
+      "example": "Please fold this paper in half.",
+      "answer": "fold",
+      "exampleZh": "請把這張紙對摺。",
+      "topic": "動作",
+      "tip": "fold 是摺疊；unfold 是展開"
+    },
+    {
+      "id": "p1-115",
+      "word": "knock",
+      "ipa": "/nɒk/",
+      "pos": "動詞",
+      "meaning": "敲；敲門",
+      "example": "Remember to knock before you come in.",
+      "answer": "knock",
+      "exampleZh": "進來前記得敲門。",
+      "topic": "日常",
+      "tip": "字首的 k 不發音；配搭：knock on the door"
+    },
+    {
+      "id": "p1-116",
+      "word": "wave",
+      "ipa": "/weɪv/",
+      "pos": "動詞",
+      "meaning": "揮手；揮動",
+      "example": "I wave to my friends every morning.",
+      "answer": "wave",
+      "exampleZh": "我每天早上向朋友揮手。",
+      "topic": "動作",
+      "tip": "表示向某人揮手：wave to someone；作名詞可指波浪"
+    },
+    {
+      "id": "p1-117",
+      "word": "shy",
+      "ipa": "/ʃaɪ/",
+      "pos": "形容詞",
+      "meaning": "害羞的；怕羞的",
+      "example": "The new boy is too shy to speak.",
+      "answer": "shy",
+      "exampleZh": "那個新來的男孩害羞得不敢說話。",
+      "topic": "性格",
+      "tip": "形容初次見人時不大敢說話或行動"
+    },
+    {
+      "id": "p1-118",
+      "word": "dirty",
+      "ipa": "/ˈdɜːti/",
+      "pos": "形容詞",
+      "meaning": "骯髒的",
+      "example": "My hands are dirty after playing in the mud.",
+      "answer": "dirty",
+      "exampleZh": "玩過泥巴後，我的手很髒。",
+      "topic": "日常",
+      "tip": "反義：clean（乾淨的）；名詞：dirt（污垢）"
+    },
+    {
+      "id": "p1-119",
+      "word": "foggy",
+      "ipa": "/ˈfɒɡi/",
+      "pos": "形容詞",
+      "meaning": "有霧的",
+      "example": "We cannot see the hills on a foggy morning.",
+      "answer": "foggy",
+      "exampleZh": "在有霧的早上，我們看不見山丘。",
+      "topic": "天氣",
+      "tip": "fog（霧）雙寫 g 再加 -y：foggy"
+    },
+    {
+      "id": "p1-120",
+      "word": "together",
+      "ipa": "/təˈɡeðə/",
+      "pos": "副詞／片語",
+      "meaning": "一起；一同",
+      "example": "My family and I sing songs together.",
+      "answer": "together",
+      "exampleZh": "我和家人一起唱歌。",
+      "topic": "日常",
+      "tip": "常用配搭：together with（連同）"
     }
   ]
 }
