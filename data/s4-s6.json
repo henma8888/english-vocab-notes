@@ -1428,6 +1428,126 @@
       "exampleZh": "綜合各方面來看，這項新交通計劃值得支持。",
       "topic": "議論",
       "tip": "用於總結論點，表示已衡量正反各方面"
+    },
+    {
+      "id": "s4-121",
+      "word": "monopoly",
+      "ipa": "/məˈnɒpəli/",
+      "pos": "名詞",
+      "meaning": "壟斷；獨佔",
+      "example": "The company has a monopoly on the supply of drinking water.",
+      "answer": "monopoly",
+      "exampleZh": "這家公司壟斷了飲用水的供應。",
+      "topic": "經濟",
+      "tip": "配搭：have a monopoly on something；形容詞：monopolistic"
+    },
+    {
+      "id": "s4-122",
+      "word": "rhetoric",
+      "ipa": "/ˈretərɪk/",
+      "pos": "名詞",
+      "meaning": "修辭；言辭；空洞的說辭",
+      "example": "The voters wanted practical policies rather than political rhetoric.",
+      "answer": "rhetoric",
+      "exampleZh": "選民想要的是實際的政策，而不是政治說辭。",
+      "topic": "議論",
+      "tip": "字首 rh 讀 /r/；常用於負面語境，指聽來動人但缺乏實質內容的言辭"
+    },
+    {
+      "id": "s4-123",
+      "word": "sovereignty",
+      "ipa": "/ˈsɒvrənti/",
+      "pos": "名詞",
+      "meaning": "主權；自主權",
+      "example": "The nation defended its sovereignty against foreign interference.",
+      "answer": "sovereignty",
+      "exampleZh": "這個國家捍衛其主權，抵抗外國干預。",
+      "topic": "政治",
+      "tip": "指國家對自身事務擁有最高且獨立的權力；形容詞：sovereign"
+    },
+    {
+      "id": "s4-124",
+      "word": "compensate",
+      "ipa": "/ˈkɒmpenseɪt/",
+      "pos": "動詞",
+      "meaning": "補償；彌補",
+      "example": "The airline agreed to compensate passengers for the cancelled flight.",
+      "answer": "compensate",
+      "exampleZh": "航空公司同意就航班取消一事向乘客作出賠償。",
+      "topic": "社會",
+      "tip": "配搭：compensate someone for something；名詞：compensation"
+    },
+    {
+      "id": "s4-125",
+      "word": "consolidate",
+      "ipa": "/kənˈsɒlɪdeɪt/",
+      "pos": "動詞",
+      "meaning": "鞏固；合併",
+      "example": "The new government tried to consolidate its power.",
+      "answer": "consolidate",
+      "exampleZh": "新政府試圖鞏固其權力。",
+      "topic": "政治",
+      "tip": "也可指合併多間公司或機構：consolidate several departments into one"
+    },
+    {
+      "id": "s4-126",
+      "word": "assimilate",
+      "ipa": "/əˈsɪməleɪt/",
+      "pos": "動詞",
+      "meaning": "同化；融入；吸收",
+      "example": "Newcomers may need time to assimilate into a different culture.",
+      "answer": "assimilate",
+      "exampleZh": "新來者可能需要時間融入另一種文化。",
+      "topic": "文化",
+      "tip": "配搭：assimilate into society；assimilate information（吸收資訊）"
+    },
+    {
+      "id": "s4-127",
+      "word": "empirical",
+      "ipa": "/ɪmˈpɪrɪkl/",
+      "pos": "形容詞",
+      "meaning": "實證的；以觀察或實驗為依據的",
+      "example": "The researchers collected empirical data through controlled experiments.",
+      "answer": "empirical",
+      "exampleZh": "研究人員透過受控實驗收集實證數據。",
+      "topic": "學術",
+      "tip": "常見詞組：empirical evidence（實證證據）"
+    },
+    {
+      "id": "s4-128",
+      "word": "stringent",
+      "ipa": "/ˈstrɪndʒənt/",
+      "pos": "形容詞",
+      "meaning": "嚴格的；嚴苛的",
+      "example": "The city introduced stringent rules on factory emissions.",
+      "answer": "stringent",
+      "exampleZh": "這座城市對工廠排放實施了嚴格的規定。",
+      "topic": "政策",
+      "tip": "常修飾 rules、regulations、requirements；反義：lenient（寬鬆的）"
+    },
+    {
+      "id": "s4-129",
+      "word": "reciprocal",
+      "ipa": "/rɪˈsɪprəkl/",
+      "pos": "形容詞",
+      "meaning": "相互的；互惠的",
+      "example": "The two countries signed a reciprocal agreement on trade.",
+      "answer": "reciprocal",
+      "exampleZh": "兩國簽訂了一項互惠貿易協議。",
+      "topic": "社會",
+      "tip": "強調雙方互相給予或回應；動詞：reciprocate（回報）"
+    },
+    {
+      "id": "s4-130",
+      "word": "in light of",
+      "ipa": "/ɪn laɪt əv/",
+      "pos": "副詞／片語",
+      "meaning": "鑑於；考慮到",
+      "example": "The committee revised its plan in light of new findings.",
+      "answer": "in light of",
+      "exampleZh": "鑑於新的研究發現，委員會修改了計劃。",
+      "topic": "議論",
+      "tip": "後接名詞或名詞片語，引出需要考慮的資訊"
     }
   ]
 }

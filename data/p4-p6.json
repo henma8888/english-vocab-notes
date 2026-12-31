@@ -1421,6 +1421,126 @@
       "exampleZh": "太陽出來後，雪漸漸消失了。",
       "topic": "日常",
       "tip": "對比：suddenly（突然）；形容詞：gradual"
+    },
+    {
+      "id": "p4-121",
+      "word": "volcano",
+      "ipa": "/vɒlˈkeɪnəʊ/",
+      "pos": "名詞",
+      "meaning": "火山",
+      "example": "The volcano erupted and covered the island in ash.",
+      "answer": "volcano",
+      "exampleZh": "火山爆發，火山灰覆蓋了整座島嶼。",
+      "topic": "自然",
+      "tip": "複數常見 volcanoes；配搭：an active volcano（活火山）"
+    },
+    {
+      "id": "p4-122",
+      "word": "fossil",
+      "ipa": "/ˈfɒsl/",
+      "pos": "名詞",
+      "meaning": "化石",
+      "example": "The children found a fossil of a shell in the rocks.",
+      "answer": "fossil",
+      "exampleZh": "孩子們在岩石中發現了一個貝殼化石。",
+      "topic": "科學",
+      "tip": "化石是保存於岩石中的古代生物遺骸或活動痕跡"
+    },
+    {
+      "id": "p4-123",
+      "word": "audience",
+      "ipa": "/ˈɔːdiəns/",
+      "pos": "名詞",
+      "meaning": "觀眾；聽眾",
+      "example": "The audience clapped loudly at the end of the play.",
+      "answer": "audience",
+      "exampleZh": "話劇結束時，觀眾熱烈鼓掌。",
+      "topic": "藝術",
+      "tip": "指一場表演的觀眾或聽眾；分辨 spectator（常指體育比賽的觀眾）"
+    },
+    {
+      "id": "p4-124",
+      "word": "absorb",
+      "ipa": "/əbˈzɔːb/",
+      "pos": "動詞",
+      "meaning": "吸收",
+      "example": "Plants absorb water through their roots.",
+      "answer": "absorb",
+      "exampleZh": "植物透過根部吸收水分。",
+      "topic": "科學",
+      "tip": "名詞：absorption；吸水毛巾可說 an absorbent towel"
+    },
+    {
+      "id": "p4-125",
+      "word": "interrupt",
+      "ipa": "/ˌɪntəˈrʌpt/",
+      "pos": "動詞",
+      "meaning": "打斷；中斷",
+      "example": "Please do not interrupt when others are speaking.",
+      "answer": "interrupt",
+      "exampleZh": "別人說話時，請不要打斷。",
+      "topic": "溝通",
+      "tip": "直接接賓語：interrupt someone；名詞：interruption"
+    },
+    {
+      "id": "p4-126",
+      "word": "explore",
+      "ipa": "/ɪkˈsplɔː/",
+      "pos": "動詞",
+      "meaning": "探索；考察",
+      "example": "We will explore the old village on Sunday.",
+      "answer": "explore",
+      "exampleZh": "我們星期日會去探索那座古老的村莊。",
+      "topic": "旅遊",
+      "tip": "名詞：explorer（探險家）；exploration（探索）"
+    },
+    {
+      "id": "p4-127",
+      "word": "jealous",
+      "ipa": "/ˈdʒeləs/",
+      "pos": "形容詞",
+      "meaning": "妒忌的；嫉妒的",
+      "example": "Tom felt jealous when his sister got a new bicycle.",
+      "answer": "jealous",
+      "exampleZh": "妹妹得到一輛新單車時，Tom 感到妒忌。",
+      "topic": "情緒",
+      "tip": "配搭：be jealous of someone（妒忌某人）"
+    },
+    {
+      "id": "p4-128",
+      "word": "transparent",
+      "ipa": "/trænsˈpærənt/",
+      "pos": "形容詞",
+      "meaning": "透明的",
+      "example": "The transparent bottle lets us see the water inside.",
+      "answer": "transparent",
+      "exampleZh": "透過這個透明瓶子，可以看到裡面的水。",
+      "topic": "科學",
+      "tip": "指光線能穿過、讓人看清另一邊的事物"
+    },
+    {
+      "id": "p4-129",
+      "word": "poisonous",
+      "ipa": "/ˈpɔɪzənəs/",
+      "pos": "形容詞",
+      "meaning": "有毒的",
+      "example": "Do not eat wild berries that may be poisonous.",
+      "answer": "poisonous",
+      "exampleZh": "不要吃可能有毒的野生莓果。",
+      "topic": "安全",
+      "tip": "名詞：poison（毒物）；poisonous 由 poison 加 -ous 構成"
+    },
+    {
+      "id": "p4-130",
+      "word": "eventually",
+      "ipa": "/ɪˈventʃuəli/",
+      "pos": "副詞／片語",
+      "meaning": "最終；終於",
+      "example": "They tried many times and eventually won the game.",
+      "answer": "eventually",
+      "exampleZh": "他們嘗試了很多次，最終贏得了比賽。",
+      "topic": "日常",
+      "tip": "常見於經過一段時間或努力後終於發生的結果"
     }
   ]
 }

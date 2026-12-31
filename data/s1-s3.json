@@ -1419,6 +1419,126 @@
       "exampleZh": "只要你明天歸還，就可以借我的平板電腦。",
       "topic": "連接詞",
       "tip": "引導表示條件的子句，後面接主語和動詞"
+    },
+    {
+      "id": "s1-121",
+      "word": "evidence",
+      "ipa": "/ˈevɪdəns/",
+      "pos": "名詞",
+      "meaning": "證據",
+      "example": "The reporter found evidence to support her claim.",
+      "answer": "evidence",
+      "exampleZh": "這位記者找到證據支持她的說法。",
+      "topic": "思辨",
+      "tip": "不可數名詞；一項證據說 a piece of evidence"
+    },
+    {
+      "id": "s1-122",
+      "word": "symptom",
+      "ipa": "/ˈsɪmptəm/",
+      "pos": "名詞",
+      "meaning": "症狀；徵兆",
+      "example": "A high fever is a common symptom of the flu.",
+      "answer": "symptom",
+      "exampleZh": "發高燒是流行性感冒的常見症狀。",
+      "topic": "健康",
+      "tip": "症狀是患者感受到或呈現的身體表現；配搭：show symptoms"
+    },
+    {
+      "id": "s1-123",
+      "word": "shortage",
+      "ipa": "/ˈʃɔːtɪdʒ/",
+      "pos": "名詞",
+      "meaning": "短缺；不足",
+      "example": "There is a shortage of clean water in the village.",
+      "answer": "shortage",
+      "exampleZh": "這條村莊缺乏清潔的水。",
+      "topic": "社會",
+      "tip": "配搭：a shortage of something；反義：surplus（過剩）"
+    },
+    {
+      "id": "s1-124",
+      "word": "estimate",
+      "ipa": "/ˈestɪmeɪt/",
+      "pos": "動詞",
+      "meaning": "估計；估算",
+      "example": "Can you estimate how long the journey will take?",
+      "answer": "estimate",
+      "exampleZh": "你能估計這段旅程需要多長時間嗎？",
+      "topic": "學習",
+      "tip": "動詞尾音讀 /eɪt/；名詞 estimate 尾音讀 /ət/ 或 /ɪt/"
+    },
+    {
+      "id": "s1-125",
+      "word": "recover",
+      "ipa": "/rɪˈkʌvə/",
+      "pos": "動詞",
+      "meaning": "復原；恢復；找回",
+      "example": "It took her two weeks to recover from the illness.",
+      "answer": "recover",
+      "exampleZh": "她花了兩個星期才從病中康復。",
+      "topic": "健康",
+      "tip": "配搭：recover from（從……中恢復）；名詞：recovery"
+    },
+    {
+      "id": "s1-126",
+      "word": "threaten",
+      "ipa": "/ˈθretn/",
+      "pos": "動詞",
+      "meaning": "威脅；恐嚇",
+      "example": "Rising sea levels threaten many coastal towns.",
+      "answer": "threaten",
+      "exampleZh": "海平面上升威脅著許多沿海城鎮。",
+      "topic": "環境",
+      "tip": "名詞：threat（威脅）；形容詞：threatening"
+    },
+    {
+      "id": "s1-127",
+      "word": "reluctant",
+      "ipa": "/rɪˈlʌktənt/",
+      "pos": "形容詞",
+      "meaning": "不情願的；勉強的",
+      "example": "He was reluctant to admit that he had made a mistake.",
+      "answer": "reluctant",
+      "exampleZh": "他不願意承認自己犯了錯。",
+      "topic": "情緒",
+      "tip": "配搭：be reluctant to do something；反義：willing（願意的）"
+    },
+    {
+      "id": "s1-128",
+      "word": "consistent",
+      "ipa": "/kənˈsɪstənt/",
+      "pos": "形容詞",
+      "meaning": "一致的；貫徹始終的",
+      "example": "Her consistent effort helped her improve her grades.",
+      "answer": "consistent",
+      "exampleZh": "她持之以恆的努力幫助她提高了成績。",
+      "topic": "學習",
+      "tip": "配搭：consistent with（與……一致）；反義：inconsistent"
+    },
+    {
+      "id": "s1-129",
+      "word": "aggressive",
+      "ipa": "/əˈɡresɪv/",
+      "pos": "形容詞",
+      "meaning": "好鬥的；具攻擊性的",
+      "example": "The dog became aggressive when strangers came near.",
+      "answer": "aggressive",
+      "exampleZh": "陌生人走近時，這隻狗變得具有攻擊性。",
+      "topic": "行為",
+      "tip": "名詞：aggression；對比：gentle（溫和的）"
+    },
+    {
+      "id": "s1-130",
+      "word": "even though",
+      "ipa": "/ˌiːvn ˈðəʊ/",
+      "pos": "副詞／片語",
+      "meaning": "即使；雖然",
+      "example": "She went running even though it was raining.",
+      "answer": "even though",
+      "exampleZh": "雖然正在下雨，她還是去跑步了。",
+      "topic": "連接詞",
+      "tip": "引導表示讓步的子句，不要與 because（因為）混淆"
     }
   ]
 }

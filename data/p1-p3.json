@@ -1408,6 +1408,126 @@
       "exampleZh": "我和家人一起唱歌。",
       "topic": "日常",
       "tip": "常用配搭：together with（連同）"
+    },
+    {
+      "id": "p1-121",
+      "word": "knee",
+      "ipa": "/niː/",
+      "pos": "名詞",
+      "meaning": "膝蓋",
+      "example": "The ball hit me on the knee.",
+      "answer": "knee",
+      "exampleZh": "球打中了我的膝蓋。",
+      "topic": "身體",
+      "tip": "字首的 k 不發音；複數：knees"
+    },
+    {
+      "id": "p1-122",
+      "word": "towel",
+      "ipa": "/ˈtaʊəl/",
+      "pos": "名詞",
+      "meaning": "毛巾",
+      "example": "Use this towel to dry your face.",
+      "answer": "towel",
+      "exampleZh": "用這條毛巾抹乾你的臉。",
+      "topic": "生活",
+      "tip": "尾音 towel 與 owl（貓頭鷹）押韻"
+    },
+    {
+      "id": "p1-123",
+      "word": "turtle",
+      "ipa": "/ˈtɜːtl/",
+      "pos": "名詞",
+      "meaning": "海龜；烏龜",
+      "example": "A green turtle lives in the sea.",
+      "answer": "turtle",
+      "exampleZh": "一隻綠色的海龜生活在海裡。",
+      "topic": "動物",
+      "tip": "tortoise 通常指陸龜；sea turtle 指海龜"
+    },
+    {
+      "id": "p1-124",
+      "word": "push",
+      "ipa": "/pʊʃ/",
+      "pos": "動詞",
+      "meaning": "推",
+      "example": "Please push the door to open it.",
+      "answer": "push",
+      "exampleZh": "請推這扇門，把它打開。",
+      "topic": "動作",
+      "tip": "反義：pull（拉）"
+    },
+    {
+      "id": "p1-125",
+      "word": "cry",
+      "ipa": "/kraɪ/",
+      "pos": "動詞",
+      "meaning": "哭",
+      "example": "The baby will cry when she is hungry.",
+      "answer": "cry",
+      "exampleZh": "這個嬰孩餓了就會哭。",
+      "topic": "情緒",
+      "tip": "過去式：cried；反義：laugh（笑）"
+    },
+    {
+      "id": "p1-126",
+      "word": "hug",
+      "ipa": "/hʌɡ/",
+      "pos": "動詞",
+      "meaning": "擁抱",
+      "example": "I hug my dog before going to school.",
+      "answer": "hug",
+      "exampleZh": "我上學前會抱抱我的狗。",
+      "topic": "動作",
+      "tip": "過去式和現在分詞要雙寫 g：hugged、hugging"
+    },
+    {
+      "id": "p1-127",
+      "word": "round",
+      "ipa": "/raʊnd/",
+      "pos": "形容詞",
+      "meaning": "圓形的",
+      "example": "Put the cake on the round table.",
+      "answer": "round",
+      "exampleZh": "把蛋糕放在圓桌上。",
+      "topic": "形狀",
+      "tip": "音近 ground（地面），兩者押韻"
+    },
+    {
+      "id": "p1-128",
+      "word": "heavy",
+      "ipa": "/ˈhevi/",
+      "pos": "形容詞",
+      "meaning": "重的；沉重的",
+      "example": "This box is too heavy for me.",
+      "answer": "heavy",
+      "exampleZh": "這個箱子對我來說太重了。",
+      "topic": "描述",
+      "tip": "反義：light（輕的）；ea 在這裡讀 /e/"
+    },
+    {
+      "id": "p1-129",
+      "word": "fast",
+      "ipa": "/fɑːst/",
+      "pos": "形容詞",
+      "meaning": "快的；快速的",
+      "example": "Cheetahs are very fast animals.",
+      "answer": "fast",
+      "exampleZh": "獵豹是跑得很快的動物。",
+      "topic": "描述",
+      "tip": "反義：slow（慢的）；fast 也可作副詞，例如 run fast"
+    },
+    {
+      "id": "p1-130",
+      "word": "on the left",
+      "ipa": "/ɒn ðə left/",
+      "pos": "副詞／片語",
+      "meaning": "在左邊",
+      "example": "The toilet is on the left.",
+      "answer": "on the left",
+      "exampleZh": "洗手間在左邊。",
+      "topic": "位置",
+      "tip": "反義：on the right（在右邊）"
     }
   ]
 }
