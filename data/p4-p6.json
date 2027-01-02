@@ -1541,6 +1541,126 @@
       "exampleZh": "他們嘗試了很多次，最終贏得了比賽。",
       "topic": "日常",
       "tip": "常見於經過一段時間或努力後終於發生的結果"
+    },
+    {
+      "id": "p4-131",
+      "word": "desert",
+      "ipa": "/ˈdezət/",
+      "pos": "名詞",
+      "meaning": "沙漠",
+      "example": "Camels can travel across the hot desert.",
+      "answer": "desert",
+      "exampleZh": "駱駝能夠穿越炎熱的沙漠。",
+      "topic": "自然",
+      "tip": "分辨 dessert（甜點）：dessert 寫兩個 s，重音在第二個音節"
+    },
+    {
+      "id": "p4-132",
+      "word": "thermometer",
+      "ipa": "/θəˈmɒmɪtə/",
+      "pos": "名詞",
+      "meaning": "溫度計；體溫計",
+      "example": "The nurse used a thermometer to check my temperature.",
+      "answer": "thermometer",
+      "exampleZh": "護士用體溫計測量我的體溫。",
+      "topic": "科學",
+      "tip": "用來量度溫度的工具；重音在 /ˈmɒm/ 這個音節"
+    },
+    {
+      "id": "p4-133",
+      "word": "architect",
+      "ipa": "/ˈɑːkɪtekt/",
+      "pos": "名詞",
+      "meaning": "建築師",
+      "example": "The architect designed a new library for our town.",
+      "answer": "architect",
+      "exampleZh": "這位建築師為我們的城鎮設計了一座新圖書館。",
+      "topic": "工作",
+      "tip": "ch 在這裡讀 /k/；名詞：architecture（建築學）"
+    },
+    {
+      "id": "p4-134",
+      "word": "evaporate",
+      "ipa": "/ɪˈvæpəreɪt/",
+      "pos": "動詞",
+      "meaning": "蒸發",
+      "example": "The sun makes water evaporate from the ground.",
+      "answer": "evaporate",
+      "exampleZh": "太陽使地面上的水蒸發。",
+      "topic": "科學",
+      "tip": "指液體變成氣體；名詞：evaporation；反義：condense（凝結）"
+    },
+    {
+      "id": "p4-135",
+      "word": "escape",
+      "ipa": "/ɪˈskeɪp/",
+      "pos": "動詞",
+      "meaning": "逃跑；逃脫",
+      "example": "Two rabbits tried to escape from their cage.",
+      "answer": "escape",
+      "exampleZh": "兩隻兔子試圖從籠子裡逃跑。",
+      "topic": "日常",
+      "tip": "配搭：escape from somewhere（從某處逃脫）"
+    },
+    {
+      "id": "p4-136",
+      "word": "behave",
+      "ipa": "/bɪˈheɪv/",
+      "pos": "動詞",
+      "meaning": "行為表現；守規矩",
+      "example": "Children should behave well in the museum.",
+      "answer": "behave",
+      "exampleZh": "孩子在博物館裡應該守規矩。",
+      "topic": "品德",
+      "tip": "名詞：behaviour（行為），英式拼寫保留 u"
+    },
+    {
+      "id": "p4-137",
+      "word": "humid",
+      "ipa": "/ˈhjuːmɪd/",
+      "pos": "形容詞",
+      "meaning": "（空氣）潮濕的",
+      "example": "Hong Kong summers are often hot and humid.",
+      "answer": "humid",
+      "exampleZh": "香港的夏天經常又熱又潮濕。",
+      "topic": "天氣",
+      "tip": "常形容含有大量水蒸氣的空氣；名詞：humidity（濕度）"
+    },
+    {
+      "id": "p4-138",
+      "word": "loyal",
+      "ipa": "/ˈlɔɪəl/",
+      "pos": "形容詞",
+      "meaning": "忠誠的",
+      "example": "Our dog is a loyal friend to the whole family.",
+      "answer": "loyal",
+      "exampleZh": "我們的狗是全家忠誠的朋友。",
+      "topic": "品德",
+      "tip": "配搭：be loyal to someone；名詞：loyalty（忠誠）"
+    },
+    {
+      "id": "p4-139",
+      "word": "rare",
+      "ipa": "/reə/",
+      "pos": "形容詞",
+      "meaning": "罕見的；稀有的",
+      "example": "These rare birds only live on a few islands.",
+      "answer": "rare",
+      "exampleZh": "這些稀有的鳥類只生活在少數島嶼上。",
+      "topic": "自然",
+      "tip": "反義：common（常見的）；副詞：rarely（很少）"
+    },
+    {
+      "id": "p4-140",
+      "word": "meanwhile",
+      "ipa": "/ˈmiːnwaɪl/",
+      "pos": "副詞／片語",
+      "meaning": "與此同時；在此期間",
+      "example": "Mum cooked dinner; meanwhile, Dad set the table.",
+      "answer": "meanwhile",
+      "exampleZh": "媽媽煮晚飯；與此同時，爸爸擺好餐桌。",
+      "topic": "日常",
+      "tip": "用來表示另一件事在同一段時間發生"
     }
   ]
 }

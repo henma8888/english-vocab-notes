@@ -1548,6 +1548,126 @@
       "exampleZh": "鑑於新的研究發現，委員會修改了計劃。",
       "topic": "議論",
       "tip": "後接名詞或名詞片語，引出需要考慮的資訊"
+    },
+    {
+      "id": "s4-131",
+      "word": "legitimacy",
+      "ipa": "/lɪˈdʒɪtɪməsi/",
+      "pos": "名詞",
+      "meaning": "合法性；正當性",
+      "example": "Free elections can strengthen the legitimacy of a government.",
+      "answer": "legitimacy",
+      "exampleZh": "自由選舉能夠增強政府的正當性。",
+      "topic": "政治",
+      "tip": "形容詞：legitimate（合法的；合理的）；不可數名詞"
+    },
+    {
+      "id": "s4-132",
+      "word": "coalition",
+      "ipa": "/ˌkəʊəˈlɪʃn/",
+      "pos": "名詞",
+      "meaning": "聯盟；聯合",
+      "example": "Several political parties formed a coalition to pass the reform.",
+      "answer": "coalition",
+      "exampleZh": "多個政黨組成聯盟，讓改革獲得通過。",
+      "topic": "政治",
+      "tip": "指不同團體為共同目標而組成的聯盟；常見詞組：a coalition government（聯合政府）"
+    },
+    {
+      "id": "s4-133",
+      "word": "polarisation",
+      "ipa": "/ˌpəʊləraɪˈzeɪʃn/",
+      "pos": "名詞",
+      "meaning": "兩極化",
+      "example": "Social media may increase political polarisation among users.",
+      "answer": "polarisation",
+      "exampleZh": "社交媒體可能加劇用戶之間的政治兩極化。",
+      "topic": "社會",
+      "tip": "英式拼寫用 -isation；動詞：polarise（使兩極分化）"
+    },
+    {
+      "id": "s4-134",
+      "word": "coerce",
+      "ipa": "/kəʊˈɜːs/",
+      "pos": "動詞",
+      "meaning": "強迫；脅迫",
+      "example": "No employer should coerce workers into giving up their rights.",
+      "answer": "coerce",
+      "exampleZh": "任何僱主都不應脅迫工人放棄自己的權利。",
+      "topic": "社會",
+      "tip": "配搭：coerce someone into doing something；名詞：coercion"
+    },
+    {
+      "id": "s4-135",
+      "word": "stigmatise",
+      "ipa": "/ˈstɪɡmətaɪz/",
+      "pos": "動詞",
+      "meaning": "污名化；使受到歧視",
+      "example": "Public campaigns should not stigmatise people with mental illness.",
+      "answer": "stigmatise",
+      "exampleZh": "公眾宣傳活動不應污名化精神疾病患者。",
+      "topic": "健康",
+      "tip": "英式拼寫用 -ise；名詞：stigma（污名）"
+    },
+    {
+      "id": "s4-136",
+      "word": "erode",
+      "ipa": "/ɪˈrəʊd/",
+      "pos": "動詞",
+      "meaning": "侵蝕；逐漸削弱",
+      "example": "Repeated scandals can erode public trust in institutions.",
+      "answer": "erode",
+      "exampleZh": "接連發生的醜聞會逐漸削弱公眾對機構的信任。",
+      "topic": "政治",
+      "tip": "原指自然力量侵蝕土地，也常用於信任、權利等逐漸減損；名詞：erosion"
+    },
+    {
+      "id": "s4-137",
+      "word": "ubiquitous",
+      "ipa": "/juːˈbɪkwɪtəs/",
+      "pos": "形容詞",
+      "meaning": "無處不在的",
+      "example": "Smartphones have become ubiquitous in modern cities.",
+      "answer": "ubiquitous",
+      "exampleZh": "智能手機在現代城市中已變得無處不在。",
+      "topic": "科技",
+      "tip": "較正式的用詞，強調隨處可見；名詞：ubiquity"
+    },
+    {
+      "id": "s4-138",
+      "word": "implicit",
+      "ipa": "/ɪmˈplɪsɪt/",
+      "pos": "形容詞",
+      "meaning": "隱含的；暗示的",
+      "example": "The plan contains an implicit assumption that all families own a computer.",
+      "answer": "implicit",
+      "exampleZh": "這項計劃隱含著一個假設：所有家庭都擁有電腦。",
+      "topic": "學術",
+      "tip": "反義：explicit（明確的）；相關動詞：imply（暗示）"
+    },
+    {
+      "id": "s4-139",
+      "word": "irreversible",
+      "ipa": "/ˌɪrɪˈvɜːsəbl/",
+      "pos": "形容詞",
+      "meaning": "不可逆轉的；無法挽回的",
+      "example": "Destroying a habitat can cause irreversible damage to wildlife.",
+      "answer": "irreversible",
+      "exampleZh": "破壞棲息地可能對野生生物造成不可逆轉的損害。",
+      "topic": "環保",
+      "tip": "ir- 表示否定，加上 reversible（可逆轉的）；反義：reversible"
+    },
+    {
+      "id": "s4-140",
+      "word": "irrespective of",
+      "ipa": "/ˌɪrɪˈspektɪv əv/",
+      "pos": "副詞／片語",
+      "meaning": "不論；不管",
+      "example": "Everyone should receive fair treatment irrespective of their background.",
+      "answer": "irrespective of",
+      "exampleZh": "不論背景如何，每個人都應該得到公平待遇。",
+      "topic": "議論",
+      "tip": "後接名詞或名詞片語；近義：regardless of"
     }
   ]
 }

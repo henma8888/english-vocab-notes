@@ -1539,6 +1539,126 @@
       "exampleZh": "雖然正在下雨，她還是去跑步了。",
       "topic": "連接詞",
       "tip": "引導表示讓步的子句，不要與 because（因為）混淆"
+    },
+    {
+      "id": "s1-131",
+      "word": "obstacle",
+      "ipa": "/ˈɒbstəkl/",
+      "pos": "名詞",
+      "meaning": "障礙；阻礙",
+      "example": "A lack of confidence can be an obstacle to learning.",
+      "answer": "obstacle",
+      "exampleZh": "缺乏自信可能成為學習的障礙。",
+      "topic": "成長",
+      "tip": "配搭：an obstacle to something；overcome an obstacle（克服障礙）"
+    },
+    {
+      "id": "s1-132",
+      "word": "strategy",
+      "ipa": "/ˈstrætədʒi/",
+      "pos": "名詞",
+      "meaning": "策略；方法",
+      "example": "Making notes is a good strategy for revising a subject.",
+      "answer": "strategy",
+      "exampleZh": "做筆記是溫習某一科目的好方法。",
+      "topic": "學習",
+      "tip": "複數：strategies；形容詞：strategic（策略性的）"
+    },
+    {
+      "id": "s1-133",
+      "word": "conflict",
+      "ipa": "/ˈkɒnflɪkt/",
+      "pos": "名詞",
+      "meaning": "衝突；矛盾",
+      "example": "The two classmates asked their teacher to settle the conflict.",
+      "answer": "conflict",
+      "exampleZh": "兩位同學請老師協助解決這場衝突。",
+      "topic": "溝通",
+      "tip": "名詞重音在第一個音節；動詞 conflict 讀 /kənˈflɪkt/"
+    },
+    {
+      "id": "s1-134",
+      "word": "reveal",
+      "ipa": "/rɪˈviːl/",
+      "pos": "動詞",
+      "meaning": "揭示；透露",
+      "example": "The survey may reveal which subjects students find difficult.",
+      "answer": "reveal",
+      "exampleZh": "這項調查可能揭示學生認為哪些科目較難。",
+      "topic": "思辨",
+      "tip": "也可指公開秘密：reveal a secret；名詞：revelation"
+    },
+    {
+      "id": "s1-135",
+      "word": "persist",
+      "ipa": "/pəˈsɪst/",
+      "pos": "動詞",
+      "meaning": "持續存在；堅持",
+      "example": "If your symptoms persist for several days, see a doctor.",
+      "answer": "persist",
+      "exampleZh": "如果你的症狀持續數天，就應該去看醫生。",
+      "topic": "健康",
+      "tip": "指某事持續下去；persist in doing something 指堅持做某事"
+    },
+    {
+      "id": "s1-136",
+      "word": "restrict",
+      "ipa": "/rɪˈstrɪkt/",
+      "pos": "動詞",
+      "meaning": "限制；約束",
+      "example": "Some parents restrict the time their children spend online.",
+      "answer": "restrict",
+      "exampleZh": "有些家長會限制孩子上網的時間。",
+      "topic": "科技",
+      "tip": "名詞：restriction；配搭：restrict access to something（限制接觸或使用某物）"
+    },
+    {
+      "id": "s1-137",
+      "word": "accurate",
+      "ipa": "/ˈækjərət/",
+      "pos": "形容詞",
+      "meaning": "準確的；精確的",
+      "example": "Make sure the information in your report is accurate.",
+      "answer": "accurate",
+      "exampleZh": "確保你報告中的資料準確無誤。",
+      "topic": "學習",
+      "tip": "名詞：accuracy（準確度）；反義：inaccurate"
+    },
+    {
+      "id": "s1-138",
+      "word": "permanent",
+      "ipa": "/ˈpɜːmənənt/",
+      "pos": "形容詞",
+      "meaning": "永久的；長期的",
+      "example": "She found a permanent job at a local company.",
+      "answer": "permanent",
+      "exampleZh": "她在一家本地公司找到一份長期職位。",
+      "topic": "成長",
+      "tip": "反義：temporary（暫時的）；副詞：permanently"
+    },
+    {
+      "id": "s1-139",
+      "word": "competitive",
+      "ipa": "/kəmˈpetətɪv/",
+      "pos": "形容詞",
+      "meaning": "競爭激烈的；好勝的",
+      "example": "It is hard to get into such a competitive industry.",
+      "answer": "competitive",
+      "exampleZh": "要進入這樣一個競爭激烈的行業並不容易。",
+      "topic": "社會",
+      "tip": "源自 compete（競爭）；形容人時指好勝，形容市場時指競爭激烈或有競爭力"
+    },
+    {
+      "id": "s1-140",
+      "word": "therefore",
+      "ipa": "/ˈðeəfɔː/",
+      "pos": "副詞／片語",
+      "meaning": "因此；所以",
+      "example": "The test was postponed; therefore, we had more time to revise.",
+      "answer": "therefore",
+      "exampleZh": "測驗延期了，因此我們有更多時間溫習。",
+      "topic": "連接詞",
+      "tip": "連接兩個完整句子時，前面常用分號或句號，不要只用逗號"
     }
   ]
 }

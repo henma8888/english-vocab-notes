@@ -1528,6 +1528,126 @@
       "exampleZh": "洗手間在左邊。",
       "topic": "位置",
       "tip": "反義：on the right（在右邊）"
+    },
+    {
+      "id": "p1-131",
+      "word": "spoon",
+      "ipa": "/spuːn/",
+      "pos": "名詞",
+      "meaning": "湯匙；匙羹",
+      "example": "I use a spoon to eat my soup.",
+      "answer": "spoon",
+      "exampleZh": "我用湯匙喝湯。",
+      "topic": "飲食",
+      "tip": "oo 在這裡讀 /uː/，與 moon（月亮）相同；複數：spoons"
+    },
+    {
+      "id": "p1-132",
+      "word": "pillow",
+      "ipa": "/ˈpɪləʊ/",
+      "pos": "名詞",
+      "meaning": "枕頭",
+      "example": "The cat is sleeping on my pillow.",
+      "answer": "pillow",
+      "exampleZh": "這隻貓正在我的枕頭上睡覺。",
+      "topic": "生活",
+      "tip": "睡覺時用來墊頭；重音在第一個音節"
+    },
+    {
+      "id": "p1-133",
+      "word": "duck",
+      "ipa": "/dʌk/",
+      "pos": "名詞",
+      "meaning": "鴨子",
+      "example": "A yellow duck is swimming in the pond.",
+      "answer": "duck",
+      "exampleZh": "一隻黃色的鴨子正在池塘裡游泳。",
+      "topic": "動物",
+      "tip": "小鴨叫 duckling；duck 與 luck（運氣）押韻"
+    },
+    {
+      "id": "p1-134",
+      "word": "pull",
+      "ipa": "/pʊl/",
+      "pos": "動詞",
+      "meaning": "拉",
+      "example": "Please pull the door with both hands.",
+      "answer": "pull",
+      "exampleZh": "請用雙手拉這扇門。",
+      "topic": "動作",
+      "tip": "反義：push（推）；u 在這裡讀短音 /ʊ/"
+    },
+    {
+      "id": "p1-135",
+      "word": "cut",
+      "ipa": "/kʌt/",
+      "pos": "動詞",
+      "meaning": "剪；切",
+      "example": "I use scissors to cut the paper.",
+      "answer": "cut",
+      "exampleZh": "我用剪刀剪紙。",
+      "topic": "動作",
+      "tip": "過去式和過去分詞都是 cut"
+    },
+    {
+      "id": "p1-136",
+      "word": "hide",
+      "ipa": "/haɪd/",
+      "pos": "動詞",
+      "meaning": "躲藏；藏起",
+      "example": "My brother likes to hide behind the door.",
+      "answer": "hide",
+      "exampleZh": "我的哥哥喜歡躲在門後。",
+      "topic": "動作",
+      "tip": "過去式：hid；hide-and-seek 是捉迷藏遊戲"
+    },
+    {
+      "id": "p1-137",
+      "word": "wet",
+      "ipa": "/wet/",
+      "pos": "形容詞",
+      "meaning": "濕的",
+      "example": "My socks are wet after the rain.",
+      "answer": "wet",
+      "exampleZh": "下雨後，我的襪子濕了。",
+      "topic": "描述",
+      "tip": "反義：dry（乾的）"
+    },
+    {
+      "id": "p1-138",
+      "word": "loud",
+      "ipa": "/laʊd/",
+      "pos": "形容詞",
+      "meaning": "大聲的；響亮的",
+      "example": "The drum makes a loud sound.",
+      "answer": "loud",
+      "exampleZh": "這面鼓發出響亮的聲音。",
+      "topic": "描述",
+      "tip": "反義：quiet（安靜的）；ou 與 cloud（雲）中的 ou 讀音相同"
+    },
+    {
+      "id": "p1-139",
+      "word": "square",
+      "ipa": "/skweə/",
+      "pos": "形容詞",
+      "meaning": "正方形的",
+      "example": "This card is square, and that one is round.",
+      "answer": "square",
+      "exampleZh": "這張卡片是正方形的，那張是圓形的。",
+      "topic": "形狀",
+      "tip": "正方形有四條一樣長的邊和四個直角；square 也可作名詞"
+    },
+    {
+      "id": "p1-140",
+      "word": "in front of",
+      "ipa": "/ɪn frʌnt əv/",
+      "pos": "副詞／片語",
+      "meaning": "在……前面",
+      "example": "There is a big tree in front of our school.",
+      "answer": "in front of",
+      "exampleZh": "我們學校前面有一棵大樹。",
+      "topic": "位置",
+      "tip": "反義：behind（在……後面）"
     }
   ]
 }
